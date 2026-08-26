@@ -352,14 +352,27 @@ document.getElementById("zout").onclick=function(){zoomAt(vp.clientWidth/2,vp.cl
 document.getElementById("zfit").onclick=function(){fit();};
 
 /* ---------- markers ---------- */
+/* Solange der Viewport den Pointer captured, liefert der Browser das click-Event
+   an den Viewport statt an den Marker. Darum wird der Klick delegiert und der
+   Marker ueber elementFromPoint bestimmt; ein Zeitfenster verhindert Doppelausloesung. */
+var lastFire=0;
+function fire(fn){ var t=Date.now(); if(t-lastFire<350) return; lastFire=t; fn(); }
 function mkMarker(cls,label,title,x,y,onclick){
   var b=document.createElement("button");
   b.type="button"; b.className="mk "+cls; b.style.left=x+"px"; b.style.top=y+"px";
   b.innerHTML='<span class="pin">'+esc(label)+'</span><span class="cap">'+esc(title)+'</span>';
   b.setAttribute("aria-label",title);
-  b.addEventListener("click",function(e){e.stopPropagation(); if(moved<6) onclick();});
+  b.__hit=onclick;
+  b.addEventListener("pointerdown",function(e){e.stopPropagation(); moved=0;});
+  b.addEventListener("click",function(e){e.stopPropagation(); fire(onclick);});
   layer.appendChild(b); marks.push(b); return b;
 }
+vp.addEventListener("click",function(e){
+  if(moved>6) return;
+  var el=document.elementFromPoint(e.clientX,e.clientY);
+  var mk=el&&el.closest?el.closest(".mk"):null;
+  if(mk&&mk.__hit) fire(mk.__hit);
+});
 VEN.forEach(function(v){ v.mark=mkMarker("venue",v.nr,v.name,v.x,v.y,function(){}); });
 L.forEach(function(l){
   l.mark=mkMarker("lokal",(l.letter||"•").toUpperCase(),l.name,l.x,l.y,function(){selectLokal(l.idx);});
