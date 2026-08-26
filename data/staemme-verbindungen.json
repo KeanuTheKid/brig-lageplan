@@ -1,0 +1,2540 @@
+{
+  "fest": {
+    "name": "Zentralfest 2026",
+    "ort": "Brig-Glis VS",
+    "datum": "28.–31. August 2026",
+    "veranstalter": "Schweizerischer Studentenverein (Schw. StV)",
+    "quelle": "zentralfest.ch/de/"
+  },
+  "map": {
+    "z": 18,
+    "ts": 256,
+    "tx0": 136886,
+    "ty0": 92924,
+    "w": 2048,
+    "h": 2048
+  },
+  "lokale": [
+    {
+      "name": "Angleterre",
+      "name_fr": "Angleterre",
+      "letter": "a",
+      "gmaps": "https://maps.app.goo.gl/srkvmoutQWJ7jmvg9",
+      "place": "ANGLETERRE RESTAURANT %26 LOUNGE BRIG",
+      "lat": 46.3162175,
+      "lng": 7.9894158,
+      "verbindungen": [
+        "GV Penthesilea",
+        "AV Staufer",
+        "GV Struthonia",
+        "GV Subsilvania"
+      ],
+      "x": 951.1,
+      "y": 1123.0
+    },
+    {
+      "name": "Restaurant Augenblick",
+      "name_fr": "Restaurant Augenblick",
+      "letter": "b",
+      "gmaps": "https://maps.app.goo.gl/JYsts6URFG9S1ERL7",
+      "place": "Restaurant Augenblick",
+      "lat": 46.3187101,
+      "lng": 7.9879702,
+      "verbindungen": [
+        "Club Agorà",
+        "AV Goten",
+        "AV Steinacher",
+        "Lepontia Bernensis",
+        "Lepontia Cantonale",
+        "Lepontia Friburgensis",
+        "Lepontia Turicensis"
+      ],
+      "x": 681.6,
+      "y": 450.2
+    },
+    {
+      "name": "Britannia",
+      "name_fr": "Britannia",
+      "letter": "c",
+      "gmaps": "https://maps.app.goo.gl/kgSq7PSdXvS8eke8A",
+      "place": "Britannia Pub",
+      "lat": 46.3167019,
+      "lng": 7.9882378,
+      "verbindungen": [
+        "SHE Activitas",
+        "AV Bodania",
+        "AV Orion",
+        "GV Rusana",
+        "GV Surlacia",
+        "GV Patschifig"
+      ],
+      "x": 731.5,
+      "y": 992.2
+    },
+    {
+      "name": "Bahnhofbuffet SBB",
+      "name_fr": "Buffet de la gare CFF",
+      "letter": "d",
+      "gmaps": "https://maps.app.goo.gl/cm7TNdutYuTQdCxa8",
+      "place": "Buffet Brig",
+      "lat": 46.3192397,
+      "lng": 7.9874069,
+      "verbindungen": [
+        "Adrasteia Sangallensis",
+        "AV Filetia Turicensis",
+        "AV Neu-Welfen",
+        "SG Himéria",
+        "SA Lémania"
+      ],
+      "x": 576.6,
+      "y": 307.3
+    },
+    {
+      "name": "Channa",
+      "name_fr": "Channa",
+      "letter": "e",
+      "gmaps": "https://maps.app.goo.gl/Qo5h92MeCrW9Bqng6",
+      "place": "Channa Brig",
+      "lat": 46.3170169,
+      "lng": 7.9872999,
+      "verbindungen": [
+        "AKV Burgundia",
+        "FHV Daltonia",
+        "GV Fidelitas",
+        "AV Froburger"
+      ],
+      "x": 556.6,
+      "y": 907.2
+    },
+    {
+      "name": "Commerce",
+      "name_fr": "Commerce",
+      "letter": "f",
+      "gmaps": "https://maps.app.goo.gl/Fn2gaxz7rMd3LACg9",
+      "place": "Commerce - Ristorante e Pizzeria",
+      "lat": 46.31641,
+      "lng": 7.987926,
+      "verbindungen": [
+        "AKV Alemannia",
+        "AV Kybelia",
+        "AV Leonina",
+        "GV Rotacher",
+        "Sectio Brigensis"
+      ],
+      "x": 673.3,
+      "y": 1071.0
+    },
+    {
+      "name": "Conti",
+      "name_fr": "Conti",
+      "letter": "g",
+      "gmaps": "https://maps.app.goo.gl/618vKntdkpZkT5Tj6",
+      "place": "Restaurant Conti",
+      "lat": 46.3175362,
+      "lng": 7.9868419,
+      "verbindungen": [
+        "SG Arvésia Genevensis",
+        "GV Berovia",
+        "SAKV Corona Sangallensis",
+        "RV Markovia",
+        "AV Turicia"
+      ],
+      "x": 471.2,
+      "y": 767.0
+    },
+    {
+      "name": "Couronne",
+      "name_fr": "Couronne",
+      "letter": "h",
+      "gmaps": "https://maps.app.goo.gl/nWMjW1UrJptTYwHt9",
+      "place": "Couronne Bar %26 Restaurant",
+      "lat": 46.316926,
+      "lng": 7.9879638,
+      "verbindungen": [
+        "GV Munatia",
+        "AV Notkeriana",
+        "AKV Rauracia",
+        "GV Suitia"
+      ],
+      "x": 680.4,
+      "y": 931.7
+    },
+    {
+      "name": "Du Pont",
+      "name_fr": "Du Pont",
+      "letter": "i",
+      "gmaps": "https://maps.app.goo.gl/fXkXxadEZFPdsEeW7",
+      "place": "Hotel du Pont",
+      "lat": 46.3159543,
+      "lng": 7.9882059,
+      "verbindungen": [
+        "SG Greviria",
+        "AKV Neu-Romania",
+        "SA Sarinia",
+        "SAV Seetalensis"
+      ],
+      "x": 725.5,
+      "y": 1194.0
+    },
+    {
+      "name": "Ganter",
+      "name_fr": "Ganter",
+      "letter": "j",
+      "gmaps": "https://maps.app.goo.gl/PVoxqQAL2tTNc9Ei8",
+      "place": "Ganter Restaurant Caf%C3%A9 Bar",
+      "lat": 46.3169023,
+      "lng": 7.9883758,
+      "verbindungen": [
+        "AB Glanzenburger",
+        "Helvetia Romana",
+        "Helvetia Tubingensis",
+        "SA Salévia",
+        "AV Waldstättia"
+      ],
+      "x": 757.2,
+      "y": 938.1
+    },
+    {
+      "name": "Matza",
+      "name_fr": "Matza",
+      "letter": "k",
+      "gmaps": "https://maps.app.goo.gl/X7qcCZHAws6ErnoAA",
+      "place": "Restaurant Matza",
+      "lat": 46.315941,
+      "lng": 7.98973,
+      "verbindungen": [
+        "GV Angelomontana",
+        "GV Abbatia Wilensis",
+        "GV Corvina",
+        "SSA Rhodania"
+      ],
+      "x": 1009.6,
+      "y": 1197.6
+    },
+    {
+      "name": "Müller",
+      "name_fr": "Müller",
+      "letter": "l",
+      "gmaps": "https://maps.app.goo.gl/XedzA9cY1YCC1KiW7",
+      "place": "Restaurant M%C3%BCller",
+      "lat": 46.3158136,
+      "lng": 7.9871768,
+      "verbindungen": [
+        "SG Agaunia",
+        "AV Fryburgia",
+        "SG Nuithonia",
+        "Romania Bernensis",
+        "Romania Turicensis"
+      ],
+      "x": 533.7,
+      "y": 1232.0
+    },
+    {
+      "name": "Runder",
+      "name_fr": "Runder",
+      "letter": "m",
+      "gmaps": "https://maps.app.goo.gl/yJF3TTWni3yZ7sru6",
+      "place": "RUNDER Store Brig",
+      "lat": 46.3161773,
+      "lng": 7.9887467,
+      "verbindungen": [
+        "AV Curiensis",
+        "Hevetia Freiburg i.Br.",
+        "Helvetia Lovaniensis",
+        "Helvetia Monacensis",
+        "Helvetia Oenipontana"
+      ],
+      "x": 826.3,
+      "y": 1133.8
+    },
+    {
+      "name": "Schlosskeller",
+      "name_fr": "Schlosskeller",
+      "letter": "n",
+      "gmaps": "https://maps.app.goo.gl/yVdnAz5cAWGBkjmR9",
+      "place": "Schlosskeller",
+      "lat": 46.3156471,
+      "lng": 7.9902648,
+      "verbindungen": [
+        "CC/AHB/Gäste/OK",
+        "AKV Kyburger",
+        "GV Palatia Solodorensis",
+        "AV Semper Fidelis"
+      ],
+      "x": 1109.3,
+      "y": 1276.9
+    },
+    {
+      "name": "Salzturm",
+      "name_fr": "Salzturm",
+      "letter": "o",
+      "gmaps": "https://maps.app.goo.gl/2Z3KM8A9fdrSw9Qf6",
+      "place": "Club-Restaurant Salzturm",
+      "lat": 46.3163846,
+      "lng": 7.9890257,
+      "verbindungen": [
+        "FHV Die Habsburger",
+        "FHV Die Nothensteiner",
+        "GV Paludia",
+        "FHV Die Ruithonen",
+        "AV Gundoldinger",
+        "FHV Turania"
+      ],
+      "x": 878.3,
+      "y": 1077.9
+    },
+    {
+      "name": "Glacier",
+      "name_fr": "Glacier",
+      "letter": null,
+      "gmaps": "https://maps.app.goo.gl/RxbMXCUEH7iVTEJw7",
+      "place": "Glacier Bar",
+      "lat": 46.3179478,
+      "lng": 7.9877516,
+      "verbindungen": [
+        "GV Desertina",
+        "GV Monte Pacis",
+        "CA Rezia",
+        "GV Zähringia"
+      ],
+      "x": 640.8,
+      "y": 656.0
+    },
+    {
+      "name": "Walliserstuba",
+      "name_fr": "Walliserstuba",
+      "letter": "q",
+      "gmaps": "https://maps.app.goo.gl/FijV7V4eTRNzE7gd7",
+      "place": "Walliserstuba",
+      "lat": 46.3176639,
+      "lng": 7.9883167,
+      "verbindungen": [
+        "AV Berchtoldia",
+        "AV Welfen",
+        "GV Wikinger"
+      ],
+      "x": 746.2,
+      "y": 732.6
+    }
+  ],
+  "venues": [
+    {
+      "nr": "1",
+      "name": "Sebastiansplatz",
+      "lat": 46.3163581,
+      "lng": 7.9881396,
+      "x": 713.2,
+      "y": 1085.0
+    },
+    {
+      "nr": "2",
+      "name": "Pfarrkirche / Pfarreizentrum",
+      "lat": 46.3165771,
+      "lng": 7.9895265,
+      "x": 971.7,
+      "y": 1025.9
+    },
+    {
+      "nr": "4",
+      "name": "Kapuzinerkapelle Glis",
+      "lat": 46.313587,
+      "lng": 7.9878802,
+      "x": 664.8,
+      "y": 1832.9
+    },
+    {
+      "nr": "5",
+      "name": "Theatersaal Kollegium",
+      "lat": 46.3147649,
+      "lng": 7.99377,
+      "x": 1762.7,
+      "y": 1515.0
+    },
+    {
+      "nr": "7",
+      "name": "Simplonhalle",
+      "lat": 46.3174039,
+      "lng": 7.9906803,
+      "x": 1186.8,
+      "y": 802.8
+    },
+    {
+      "nr": "B",
+      "name": "Bahnhof Brig",
+      "lat": 46.3193187,
+      "lng": 7.988264,
+      "x": 736.3,
+      "y": 285.9
+    }
+  ],
+  "verbindungen": [
+    {
+      "name": "GV Penthesilea",
+      "lokal": "Angleterre",
+      "lokal_letter": "a",
+      "official_name": "GV Penthesilea",
+      "kanton": "Appenzell Innerrhoden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Gymnasium St. Antonius, Hauptgasse 51, 9050 Appenzell",
+      "website": null,
+      "gruendung": "1993",
+      "sprache": "d",
+      "mitglieder": "w",
+      "kuerzel": "PT",
+      "art": "G",
+      "stadt": "Appenzell",
+      "abroad": false,
+      "ort_label": "Appenzell",
+      "cx": 761.4,
+      "cy": 156.3
+    },
+    {
+      "name": "AV Staufer",
+      "lokal": "Angleterre",
+      "lokal_letter": "a",
+      "official_name": "AV Staufer",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Avenue du Guintzet 15, 1700 Fribourg",
+      "website": "https://www.staufer.ch/",
+      "gruendung": "1937",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "ST",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "GV Struthonia",
+      "lokal": "Angleterre",
+      "lokal_letter": "a",
+      "official_name": "GV Struthonia",
+      "kanton": "Nidwalden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kollegium St. Fidelis, Mürgstrasse 20, 6371 Stans | Diä Geilschtischtä!",
+      "website": null,
+      "gruendung": "1909",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "SH",
+      "art": "G",
+      "stadt": "Stans",
+      "abroad": false,
+      "ort_label": "Stans",
+      "cx": 531.3,
+      "cy": 277.2
+    },
+    {
+      "name": "GV Subsilvania",
+      "lokal": "Angleterre",
+      "lokal_letter": "a",
+      "official_name": "GV Subsilvania",
+      "kanton": "Obwalden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Hotel Metzgern, Dorfplatz 5, 6060 Sarnen",
+      "website": null,
+      "gruendung": "1860",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "SB",
+      "art": "G",
+      "stadt": "Sarnen",
+      "abroad": false,
+      "ort_label": "Sarnen",
+      "cx": 504.9,
+      "cy": 297.0
+    },
+    {
+      "name": "Club Agorà",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "AV Agorà",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Université de Fribourg, Av. de l'Europe 20, 1700 Fribourg",
+      "website": null,
+      "gruendung": "1971",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "AF",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "AV Goten",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "AV Goten",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Université Fribourg, Av. de l'Europe 20, 1700 Fribourg",
+      "website": "http://www.avgoten.ch/",
+      "gruendung": "1953",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "GO",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "AV Steinacher",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "AV Steinacher",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Rosenbergstrasse 6, 9000 St. Gallen",
+      "website": "https://neu.avsteinacher.ch/",
+      "gruendung": "1953",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "SR",
+      "art": "A",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "Lepontia Bernensis",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "SA Lepontia Bernensis",
+      "kanton": "Bern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Bern, Hochschulstrasse 6, 3012 Bern",
+      "website": null,
+      "gruendung": "1931",
+      "sprache": "i",
+      "mitglieder": "m/w",
+      "kuerzel": "LB",
+      "art": "A",
+      "stadt": "Bern",
+      "abroad": false,
+      "ort_label": "Bern",
+      "cx": 329.9,
+      "cy": 280.0
+    },
+    {
+      "name": "Lepontia Cantonale",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "SA Lepontia Cantonale",
+      "kanton": "Tessin",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Università della Svizzera italiana, Via Giuseppe Buffi 13, 6900 Lugano",
+      "website": null,
+      "gruendung": "1885",
+      "sprache": "i",
+      "mitglieder": "m",
+      "kuerzel": "LC",
+      "art": "A",
+      "stadt": "Lugano",
+      "abroad": false,
+      "ort_label": "Lugano",
+      "cx": 660.3,
+      "cy": 582.4
+    },
+    {
+      "name": "Lepontia Friburgensis",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "SA Lepontia Friburgensis",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Université Fribourg, Av. de l'Europe 20, 1700 Fribourg",
+      "website": null,
+      "gruendung": "1915",
+      "sprache": "i",
+      "mitglieder": "m/w",
+      "kuerzel": "LF",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "Lepontia Turicensis",
+      "lokal": "Restaurant Augenblick",
+      "lokal_letter": "b",
+      "official_name": "SA Lepontia Turicensis",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Zürich, Rämistrasse 71, 8006 Zürich",
+      "website": null,
+      "gruendung": "1915",
+      "sprache": "i",
+      "mitglieder": "m/w",
+      "kuerzel": "LF",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "SHE Activitas",
+      "lokal": "Britannia",
+      "lokal_letter": "c",
+      "official_name": "SHE Activitas",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Fachhochschule"
+      ],
+      "adresse": "HEIA-FR / HES-SO Fribourg, Boulevard de Pérolles 80, 1700 Fribourg",
+      "website": "https://activitas.ch/",
+      "gruendung": "1917",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "",
+      "art": "I",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "AV Bodania",
+      "lokal": "Britannia",
+      "lokal_letter": "c",
+      "official_name": "AV Bodania",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Papagei, Hinterlauben 4, 9000 St. Gallen",
+      "website": "https://bodania.ch/",
+      "gruendung": "1925",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "BO",
+      "art": "A",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "AV Orion",
+      "lokal": "Britannia",
+      "lokal_letter": "c",
+      "official_name": "AV Orion",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Oberhof, Zürichbergstrasse 24, 8032 Zürich",
+      "website": "https://www.av-orion.ch/",
+      "gruendung": "1964",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "OR",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "GV Rusana",
+      "lokal": "Britannia",
+      "lokal_letter": "c",
+      "official_name": "GV Rusana",
+      "kanton": "Uri",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonale Mittelschule Uri, Gotthardstrasse 59, 6460 Uri",
+      "website": "https://gvrusana.jimdofree.com/",
+      "gruendung": "1918",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "RS",
+      "art": "G",
+      "stadt": "Altdorf UR",
+      "abroad": false,
+      "ort_label": "Altdorf UR",
+      "cx": 592.0,
+      "cy": 301.4
+    },
+    {
+      "name": "GV Surlacia",
+      "lokal": "Britannia",
+      "lokal_letter": "c",
+      "official_name": "GV Surlacia",
+      "kanton": "Luzern",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Sursee, Moosgasse 11, 6210 Sursee",
+      "website": "https://www.surlacia.ch/",
+      "gruendung": "1991",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "SA",
+      "art": "G",
+      "stadt": "Sursee",
+      "abroad": false,
+      "ort_label": "Sursee",
+      "cx": 474.2,
+      "cy": 207.5
+    },
+    {
+      "name": "GV Patschifig",
+      "lokal": "Britannia",
+      "lokal_letter": "c",
+      "official_name": "GV Patschifig",
+      "kanton": "Graubünden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Bündner Kantonsschule, Arosastrasse 2, 7000 Chur",
+      "website": null,
+      "gruendung": null,
+      "sprache": null,
+      "mitglieder": null,
+      "kuerzel": null,
+      "art": null,
+      "stadt": "Chur",
+      "abroad": false,
+      "ort_label": "Chur",
+      "cx": 787.1,
+      "cy": 310.2
+    },
+    {
+      "name": "Adrasteia Sangallensis",
+      "lokal": "Bahnhofbuffet SBB",
+      "lokal_letter": "d",
+      "official_name": "Adrasteia Sangallensis",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule am Burggraben, Burggraben 21, 9000 St. Gallen",
+      "website": "https://adrasteiasg.wordpress.com/",
+      "gruendung": "1989",
+      "sprache": "d",
+      "mitglieder": "w",
+      "kuerzel": "A!",
+      "art": "G",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "AV Filetia Turicensis",
+      "lokal": "Bahnhofbuffet SBB",
+      "lokal_letter": "d",
+      "official_name": "AV Filetia Turicensis",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Zum Grünen Glas, Untere Zäune 15, 8001 Zürich",
+      "website": "https://www.av-filetia-turicensis.ch/",
+      "gruendung": "2012",
+      "sprache": "d",
+      "mitglieder": "w",
+      "kuerzel": "FT",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "AV Neu-Welfen",
+      "lokal": "Bahnhofbuffet SBB",
+      "lokal_letter": "d",
+      "official_name": "AV Neu-Welfen",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Zürich, Rämistrasse 71, 8006 Zürich",
+      "website": "https://neuwelfen.ch/wordpress/",
+      "gruendung": "1946",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "NW",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "SG Himéria",
+      "lokal": "Bahnhofbuffet SBB",
+      "lokal_letter": "d",
+      "official_name": null,
+      "kanton": "Jura",
+      "stufe": [],
+      "adresse": null,
+      "website": null,
+      "gruendung": "1925",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "HI",
+      "art": "G",
+      "stadt": "Porrentruy",
+      "abroad": false,
+      "ort_label": "Porrentruy",
+      "cx": 247.0,
+      "cy": 128.0
+    },
+    {
+      "name": "SA Lémania",
+      "lokal": "Bahnhofbuffet SBB",
+      "lokal_letter": "d",
+      "official_name": "SA Lémania",
+      "kanton": "Waadt",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "La Pinte Besson, Rue de l'Ale 4, 1003 Lausanne",
+      "website": "https://www.lemania1891.ch/",
+      "gruendung": "1891",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "LE",
+      "art": "A",
+      "stadt": "Lausanne",
+      "abroad": false,
+      "ort_label": "Lausanne",
+      "cx": 149.2,
+      "cy": 417.2
+    },
+    {
+      "name": "AKV Burgundia",
+      "lokal": "Channa",
+      "lokal_letter": "e",
+      "official_name": "AKV Burgundia",
+      "kanton": "Bern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Münstergasse 50, 3011 Bern",
+      "website": "https://www.burgundia.ch/",
+      "gruendung": "1865",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "BU",
+      "art": "A",
+      "stadt": "Bern",
+      "abroad": false,
+      "ort_label": "Bern",
+      "cx": 329.9,
+      "cy": 280.0
+    },
+    {
+      "name": "FHV Daltonia",
+      "lokal": "Channa",
+      "lokal_letter": "e",
+      "official_name": "FHV Daltonia",
+      "kanton": "Basel Landschaft",
+      "stufe": [
+        "Fachhochschule"
+      ],
+      "adresse": "FHNW Campus Muttenz, Hofackerstrasse 30, 4132 Muttenz",
+      "website": null,
+      "gruendung": "1976",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "DA",
+      "art": "I",
+      "stadt": "Muttenz BL",
+      "abroad": false,
+      "ort_label": "Muttenz BL",
+      "cx": 371.7,
+      "cy": 89.6
+    },
+    {
+      "name": "GV Fidelitas",
+      "lokal": "Channa",
+      "lokal_letter": "e",
+      "official_name": "GV Fidelitas",
+      "kanton": "Schaffhausen",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Schaffhausen, Pestalozzistrasse 20, 8200 Schaffhausen",
+      "website": null,
+      "gruendung": null,
+      "sprache": null,
+      "mitglieder": null,
+      "kuerzel": null,
+      "art": null,
+      "stadt": "Schaffhausen",
+      "abroad": false,
+      "ort_label": "Schaffhausen",
+      "cx": 590.5,
+      "cy": 36.9
+    },
+    {
+      "name": "AV Froburger",
+      "lokal": "Channa",
+      "lokal_letter": "e",
+      "official_name": "AV Froburger",
+      "kanton": "Basel Stadt",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Ueli Brau Bar, Rheingasse 43, 4058 Basel",
+      "website": "https://www.avfroburger.ch/",
+      "gruendung": "1939",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "FB",
+      "art": "A",
+      "stadt": "Basel",
+      "abroad": false,
+      "ort_label": "Basel",
+      "cx": 359.8,
+      "cy": 82.0
+    },
+    {
+      "name": "AKV Alemannia",
+      "lokal": "Commerce",
+      "lokal_letter": "f",
+      "official_name": "AKV Alemannia",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Genossenschaft Alemannenhaus, Rue de Lausanne 25, 1700 Freiburg",
+      "website": "https://alemannia.ch/",
+      "gruendung": "1895",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "AL!",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "AV Kybelia",
+      "lokal": "Commerce",
+      "lokal_letter": "f",
+      "official_name": "AV Kybelia",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Am Gallusplatz. Gallusstrasse 24, 9000 St. Gallen",
+      "website": "https://www.kybelia.ch/",
+      "gruendung": "1999",
+      "sprache": "d",
+      "mitglieder": "w",
+      "kuerzel": "KB",
+      "art": "A",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "AV Leonina",
+      "lokal": "Commerce",
+      "lokal_letter": "f",
+      "official_name": "AV Leonina",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Le soleil blanc., Rue de la Samaritaine 29, 1700 Fribourg",
+      "website": "https://www.leonina.ch/",
+      "gruendung": "1896",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "LN",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "GV Rotacher",
+      "lokal": "Commerce",
+      "lokal_letter": "f",
+      "official_name": "GV Rotacher",
+      "kanton": "Appenzell Innerrhoden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Gymnasium St. Antonius, Hauptgasse 51, 9050 Appenzell",
+      "website": "https://rotacher.ch/",
+      "gruendung": "1941",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "RO",
+      "art": "G",
+      "stadt": "Appenzell",
+      "abroad": false,
+      "ort_label": "Appenzell",
+      "cx": 761.4,
+      "cy": 156.3
+    },
+    {
+      "name": "Sectio Brigensis",
+      "lokal": "Commerce",
+      "lokal_letter": "f",
+      "official_name": "Sectio Brigensis",
+      "kanton": "Wallis",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kollegium Spiritus Sanctus Brig, Kollegiumsplatz 8, 3900 Brig-Glis",
+      "website": "https://www.brigensis.ch/",
+      "gruendung": "1843",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "BR",
+      "art": "G",
+      "stadt": "Brig-Glis",
+      "abroad": false,
+      "ort_label": "Brig-Glis",
+      "cx": 445.2,
+      "cy": 491.7
+    },
+    {
+      "name": "SG Arvésia Genevensis",
+      "lokal": "Conti",
+      "lokal_letter": "g",
+      "official_name": "SG Arvésia",
+      "kanton": "Genf",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Collège Sismondi, Chem. Eugène-Rigot 3, 1202 Genève",
+      "website": "http://federationromande.weebly.com/sg-arveacutesia.html",
+      "gruendung": "1946",
+      "sprache": "f",
+      "mitglieder": "m",
+      "kuerzel": "AR",
+      "art": "G",
+      "stadt": "Genève",
+      "abroad": false,
+      "ort_label": "Genève",
+      "cx": 42.0,
+      "cy": 519.5
+    },
+    {
+      "name": "GV Berovia",
+      "lokal": "Conti",
+      "lokal_letter": "g",
+      "official_name": "GV Berovia",
+      "kanton": "Luzern",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Beromünster, Am Sandhübel 12, 6215 Beromünster",
+      "website": null,
+      "gruendung": "1983",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "BV",
+      "art": "G",
+      "stadt": "Beromünster",
+      "abroad": false,
+      "ort_label": "Beromünster",
+      "cx": 493.0,
+      "cy": 196.1
+    },
+    {
+      "name": "SAKV Corona Sangallensis",
+      "lokal": "Conti",
+      "lokal_letter": "g",
+      "official_name": "SAKV Corona Sangallensis",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Restaurant Papagei, Hinterlauben 4, 9000 St. Gallen",
+      "website": "https://corona-sangallensis.ch/",
+      "gruendung": "1896",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "CS",
+      "art": "G",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "RV Markovia",
+      "lokal": "Conti",
+      "lokal_letter": "g",
+      "official_name": "RV Markovia",
+      "kanton": "Schwyz",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Ausserschwyz, Seestrasse 77, 8855 Wangen",
+      "website": null,
+      "gruendung": "1965",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "MA",
+      "art": "G",
+      "stadt": "Wangen SZ",
+      "abroad": false,
+      "ort_label": "Wangen SZ",
+      "cx": 648.0,
+      "cy": 201.1
+    },
+    {
+      "name": "AV Turicia",
+      "lokal": "Conti",
+      "lokal_letter": "g",
+      "official_name": "AV Turicia",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Ristorante Toscano, Schmidgasse 3, 8001 Zürich",
+      "website": "https://www.turicia.ch/",
+      "gruendung": "1860",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "TU",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "GV Munatia",
+      "lokal": "Couronne",
+      "lokal_letter": "h",
+      "official_name": null,
+      "kanton": "Basel Stadt",
+      "stufe": [],
+      "adresse": null,
+      "website": null,
+      "gruendung": "1991",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "MU",
+      "art": "G",
+      "stadt": "Basel",
+      "abroad": false,
+      "ort_label": "Basel",
+      "cx": 359.8,
+      "cy": 82.0
+    },
+    {
+      "name": "AV Notkeriana",
+      "lokal": "Couronne",
+      "lokal_letter": "h",
+      "official_name": "AV Notkeriana",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Cafe Gschwend, Goliathgasse 7, 9000 St. Gallen",
+      "website": "https://notkeriana.ch/",
+      "gruendung": "1990",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "NK",
+      "art": "A",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "AKV Rauracia",
+      "lokal": "Couronne",
+      "lokal_letter": "h",
+      "official_name": "AKV Rauracia",
+      "kanton": "Basel Stadt",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Löwenzorn, Gemsberg 3, 4051 Basel",
+      "website": "https://www.rauracia.ch/",
+      "gruendung": "1863",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "RA",
+      "art": "A",
+      "stadt": "Basel",
+      "abroad": false,
+      "ort_label": "Basel",
+      "cx": 359.8,
+      "cy": 82.0
+    },
+    {
+      "name": "GV Suitia",
+      "lokal": "Couronne",
+      "lokal_letter": "h",
+      "official_name": "GV Suitia",
+      "kanton": "Schwyz",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Kollegium Schwyz, Kollegiumstrasse 24, 6430 Schwyz",
+      "website": "https://suitia.ch/",
+      "gruendung": "1843",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "SU",
+      "art": "G",
+      "stadt": "Schwyz",
+      "abroad": false,
+      "ort_label": "Schwyz",
+      "cx": 609.8,
+      "cy": 244.8
+    },
+    {
+      "name": "SG Greviria",
+      "lokal": "Du Pont",
+      "lokal_letter": "i",
+      "official_name": "SG Greviria",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Collège du Sud, Rue de Dardens 79, 1630 Bulle",
+      "website": null,
+      "gruendung": "1989",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "GR",
+      "art": "G",
+      "stadt": "Bulle FR",
+      "abroad": false,
+      "ort_label": "Bulle FR",
+      "cx": 243.0,
+      "cy": 386.0
+    },
+    {
+      "name": "AKV Neu-Romania",
+      "lokal": "Du Pont",
+      "lokal_letter": "i",
+      "official_name": "AKV Neu-Romania",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Rue du Pont-Muré 10, 1700 Fribourg",
+      "website": "https://www.neuromania.ch/",
+      "gruendung": "1938",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "NR",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "SA Sarinia",
+      "lokal": "Du Pont",
+      "lokal_letter": "i",
+      "official_name": "SA Sarinia",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Aigle Noir, Rue des Alpes 10, 1700 Fribourg",
+      "website": "https://sarinia.ch/",
+      "gruendung": "1895",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "SA",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "SAV Seetalensis",
+      "lokal": "Du Pont",
+      "lokal_letter": "i",
+      "official_name": "SAV Seetalensis",
+      "kanton": "Luzern",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Seetal, Alte Klosterstrasse15, 6283 Baldegg",
+      "website": "https://www.seetalensis.ch/",
+      "gruendung": "1975",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "SE",
+      "art": "A",
+      "stadt": "Baldegg LU",
+      "abroad": false,
+      "ort_label": "Baldegg LU",
+      "cx": 512.4,
+      "cy": 203.2
+    },
+    {
+      "name": "AB Glanzenburger",
+      "lokal": "Ganter",
+      "lokal_letter": "j",
+      "official_name": "AB Glanzenburger",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Rheinfelder Bierhalle, Niederdorfstrasse 76, 8001 Zürich",
+      "website": "https://www.glanzenburger.ch/",
+      "gruendung": "1959",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "GL",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "Helvetia Romana",
+      "lokal": "Ganter",
+      "lokal_letter": "j",
+      "official_name": "AV Helvetia Romana",
+      "kanton": "Vatikan Staat",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Basílica de San Pedro, Piazza San Pietro, Vatican City (Vatikan)",
+      "website": null,
+      "gruendung": "1850",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "HR",
+      "art": "A",
+      "stadt": "Roma",
+      "abroad": true,
+      "ort_label": "Rom (IT)",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "Helvetia Tubingensis",
+      "lokal": "Ganter",
+      "lokal_letter": "j",
+      "official_name": "AV Helvetia Tubingensis",
+      "kanton": "Deutschland",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Tübingen, Geschwister-Scholl-Platz, 72074 Tübingen (D)",
+      "website": null,
+      "gruendung": "1843",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "HF",
+      "art": "A",
+      "stadt": "Tübingen",
+      "abroad": true,
+      "ort_label": "Tübingen (DE)",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "SA Salévia",
+      "lokal": "Ganter",
+      "lokal_letter": "j",
+      "official_name": "SA Salévia",
+      "kanton": "Genf",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Le Green Café, Bd Carl-Vogt 77, 1205 Genève; Stamm : mardi soir , 18h30",
+      "website": "https://www.salevia.ch/",
+      "gruendung": "1876",
+      "sprache": "f",
+      "mitglieder": "m",
+      "kuerzel": "SL",
+      "art": "A",
+      "stadt": "Genève",
+      "abroad": false,
+      "ort_label": "Genève",
+      "cx": 42.0,
+      "cy": 519.5
+    },
+    {
+      "name": "AV Waldstättia",
+      "lokal": "Ganter",
+      "lokal_letter": "j",
+      "official_name": "AV Waldstättia",
+      "kanton": "Luzern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Hotel Des Alpes, Rathausquai 5, 6004 Luzern",
+      "website": "https://waldstaettia.ch/wordpress/",
+      "gruendung": "1891",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "WA",
+      "art": "A",
+      "stadt": "Luzern",
+      "abroad": false,
+      "ort_label": "Luzern",
+      "cx": 518.0,
+      "cy": 246.5
+    },
+    {
+      "name": "GV Angelomontana",
+      "lokal": "Matza",
+      "lokal_letter": "k",
+      "official_name": "GV Angelomontana",
+      "kanton": "Obwalden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Benediktinerkloster 5, 6390 Engelberg",
+      "website": "https://angelomontana.ch/",
+      "gruendung": "1907",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "AM",
+      "art": "G",
+      "stadt": "Engelberg",
+      "abroad": false,
+      "ort_label": "Engelberg",
+      "cx": 539.8,
+      "cy": 320.7
+    },
+    {
+      "name": "GV Abbatia Wilensis",
+      "lokal": "Matza",
+      "lokal_letter": "k",
+      "official_name": "GV Abbatia Wilensis",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Zur Falkenburg, Kirchgasse 43, 9500 Wil",
+      "website": "https://www.abbatia.ch/",
+      "gruendung": "1978",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "AW",
+      "art": "G",
+      "stadt": "Wil SG",
+      "abroad": false,
+      "ort_label": "Wil SG",
+      "cx": 680.2,
+      "cy": 112.3
+    },
+    {
+      "name": "GV Corvina",
+      "lokal": "Matza",
+      "lokal_letter": "k",
+      "official_name": "GV Corvina",
+      "kanton": "Schwyz",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Stiftsschule Einsiedeln, Kloster, 8840 Einsiedeln",
+      "website": "https://corvina.ch/",
+      "gruendung": "1848",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "CO",
+      "art": "G",
+      "stadt": "Einsiedeln",
+      "abroad": false,
+      "ort_label": "Einsiedeln",
+      "cx": 616.0,
+      "cy": 221.7
+    },
+    {
+      "name": "SSA Rhodania",
+      "lokal": "Matza",
+      "lokal_letter": "k",
+      "official_name": "SSA Rhodania",
+      "kanton": "Wallis",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Hôtel de la Poste, Rue du Bourg 22, 3960 Sierre",
+      "website": "http://www.rhodania1846.ch/",
+      "gruendung": "1846",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "RH",
+      "art": "G",
+      "stadt": "Sierre",
+      "abroad": false,
+      "ort_label": "Sierre",
+      "cx": 347.5,
+      "cy": 490.6
+    },
+    {
+      "name": "SG Agaunia",
+      "lokal": "Müller",
+      "lokal_letter": "l",
+      "official_name": "SG Agaunia",
+      "kanton": "Wallis",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Lycée-Collège de St-Maurice, 1890 St-Maurice",
+      "website": "https://www.agaunia.ch/",
+      "gruendung": "1859",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "AG",
+      "art": "G",
+      "stadt": "St-Maurice",
+      "abroad": false,
+      "ort_label": "St-Maurice",
+      "cx": 231.2,
+      "cy": 513.7
+    },
+    {
+      "name": "AV Fryburgia",
+      "lokal": "Müller",
+      "lokal_letter": "l",
+      "official_name": "AV Fryburgia",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Le Corsaire, Rue de Lausanne 52, 1700 Fribourg",
+      "website": "https://fryburgia.ch/",
+      "gruendung": "1918",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "FR",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "SG Nuithonia",
+      "lokal": "Müller",
+      "lokal_letter": "l",
+      "official_name": "SG Nuithonia",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Collège de Gambach, Av. Louis-Weck-Reynold 9, 1700 Fribourg",
+      "website": "https://nuithonia.ch/",
+      "gruendung": "1845",
+      "sprache": "f",
+      "mitglieder": "m/w",
+      "kuerzel": "NU!",
+      "art": "G",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "Romania Bernensis",
+      "lokal": "Müller",
+      "lokal_letter": "l",
+      "official_name": "AV Romania Bernensis",
+      "kanton": "Bern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Bern, Hochschulstrasse 6, 3012 Bern",
+      "website": "https://www.romania-bernensis.ch/",
+      "gruendung": "1945",
+      "sprache": "f",
+      "mitglieder": "m",
+      "kuerzel": "?",
+      "art": "A",
+      "stadt": "Bern",
+      "abroad": false,
+      "ort_label": "Bern",
+      "cx": 329.9,
+      "cy": 280.0
+    },
+    {
+      "name": "Romania Turicensis",
+      "lokal": "Müller",
+      "lokal_letter": "l",
+      "official_name": "SA Romania Turicensis",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Zürich, Rämistrasse 71, 8006 Zürich",
+      "website": null,
+      "gruendung": "1930",
+      "sprache": "f",
+      "mitglieder": "m",
+      "kuerzel": "RT",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "AV Curiensis",
+      "lokal": "Runder",
+      "lokal_letter": "m",
+      "official_name": "AV Curiensis",
+      "kanton": "Graubünden",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Priesterseminar St. Luzi, Alte Schanfiggerstrasse 7, 7000 Chur",
+      "website": "https://avcuriensis.wordpress.com/",
+      "gruendung": "1868",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "CU",
+      "art": "A",
+      "stadt": "Chur",
+      "abroad": false,
+      "ort_label": "Chur",
+      "cx": 787.1,
+      "cy": 310.2
+    },
+    {
+      "name": "Hevetia Freiburg i.Br.",
+      "lokal": "Runder",
+      "lokal_letter": "m",
+      "official_name": "AV Helvetia Freiburg im Breisgau",
+      "kanton": "Deutschland",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Röderstraße 2, 79104 Freiburg im Breisgau (D)",
+      "website": "https://helvetia-freiburg.jimdofree.com/",
+      "gruendung": "1843",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "HF",
+      "art": "A",
+      "stadt": "Freiburg im Breisgau",
+      "abroad": true,
+      "ort_label": "Freiburg i.Br. (DE)",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "Helvetia Lovaniensis",
+      "lokal": "Runder",
+      "lokal_letter": "m",
+      "official_name": "AV Helvetia Lovaniensis",
+      "kanton": "Belgien",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Katholieke Universiteit Leuven, Oude Markt, Leuven (Bel)",
+      "website": null,
+      "gruendung": "1872",
+      "sprache": "d/f",
+      "mitglieder": "m/w",
+      "kuerzel": "HL",
+      "art": "A",
+      "stadt": "Leuven",
+      "abroad": true,
+      "ort_label": "Leuven (BE)",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "Helvetia Monacensis",
+      "lokal": "Runder",
+      "lokal_letter": "m",
+      "official_name": "AV Helvetia Monacensis",
+      "kanton": "Deutschland",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Münschen, Geschwister-Scholl-Platz 1, 80539 München (D)",
+      "website": null,
+      "gruendung": "1844",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "HM",
+      "art": "A",
+      "stadt": "München",
+      "abroad": true,
+      "ort_label": "München (DE)",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "Helvetia Oenipontana",
+      "lokal": "Runder",
+      "lokal_letter": "m",
+      "official_name": "AV Helvetia Oenipontana",
+      "kanton": "Österreich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Universität Innsbruck, Innrain 52, 6020 Innsbruck (Ö)",
+      "website": "http://www.helvetiaoenipontana.ch/",
+      "gruendung": "1860",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "HO",
+      "art": "A",
+      "stadt": "Innsbruck",
+      "abroad": true,
+      "ort_label": "Innsbruck (AT)",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "CC/AHB/Gäste/OK",
+      "lokal": "Schlosskeller",
+      "lokal_letter": "n",
+      "special": true,
+      "label": "Centralcomité / Alt-Herrenbund / Gäste / OK",
+      "cx": null,
+      "cy": null
+    },
+    {
+      "name": "AKV Kyburger",
+      "lokal": "Schlosskeller",
+      "lokal_letter": "n",
+      "official_name": "AKV Kyburger",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Linde Oberstrass, Universitätstrasse 91, 8006 Zürich",
+      "website": "https://www.kyburger.ch/",
+      "gruendung": "1912",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "KY",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "GV Palatia Solodorensis",
+      "lokal": "Schlosskeller",
+      "lokal_letter": "n",
+      "official_name": "GV Palatia Solodorensis",
+      "kanton": "Solothurn",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Rathausgasse 15, 4500 Solothurn",
+      "website": "https://palatia.ch/",
+      "gruendung": "1955",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "PS",
+      "art": "G",
+      "stadt": "Solothurn",
+      "abroad": false,
+      "ort_label": "Solothurn",
+      "cx": 377.8,
+      "cy": 160.0
+    },
+    {
+      "name": "AV Semper Fidelis",
+      "lokal": "Schlosskeller",
+      "lokal_letter": "n",
+      "official_name": "AV Semper Fidelis",
+      "kanton": "Luzern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Fluhmattweg 10, 6004 Luzern",
+      "website": "https://semper-fidelis.ch/",
+      "gruendung": "1843",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "SF",
+      "art": "A",
+      "stadt": "Luzern",
+      "abroad": false,
+      "ort_label": "Luzern",
+      "cx": 518.0,
+      "cy": 246.5
+    },
+    {
+      "name": "FHV Die Habsburger",
+      "lokal": "Salzturm",
+      "lokal_letter": "o",
+      "official_name": "FHV Die Habsburger",
+      "kanton": "Aargau",
+      "stufe": [
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Vindonissa, Reutenenstrasse 16, 5210 Windisch",
+      "website": "https://www.habsburger.ch/",
+      "gruendung": "1966",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "HA",
+      "art": "I",
+      "stadt": "Windisch AG",
+      "abroad": false,
+      "ort_label": "Windisch AG",
+      "cx": 498.7,
+      "cy": 107.7
+    },
+    {
+      "name": "FHV Die Nothensteiner",
+      "lokal": "Salzturm",
+      "lokal_letter": "o",
+      "official_name": "FHV Die Nothensteiner",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Zeughaus, Zeughausgasse 2, 9000 St. Gallen",
+      "website": "https://nothensteiner.ch/",
+      "gruendung": "1984",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "NO",
+      "art": "I",
+      "stadt": "St. Gallen",
+      "abroad": false,
+      "ort_label": "St. Gallen",
+      "cx": 754.0,
+      "cy": 125.2
+    },
+    {
+      "name": "GV Paludia",
+      "lokal": "Salzturm",
+      "lokal_letter": "o",
+      "official_name": "GV Paludia",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kantonsschule Heerbrugg, Karl-Völker-Strasse 11, 9435 Heerbrugg",
+      "website": null,
+      "gruendung": "1991",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "PH",
+      "art": "G",
+      "stadt": "Heerbrugg",
+      "abroad": false,
+      "ort_label": "Heerbrugg",
+      "cx": 809.3,
+      "cy": 130.1
+    },
+    {
+      "name": "FHV Die Ruithonen",
+      "lokal": "Salzturm",
+      "lokal_letter": "o",
+      "official_name": "FHV Die Ruithonen",
+      "kanton": "Bern",
+      "stufe": [
+        "Fachhochschule"
+      ],
+      "adresse": "Berner Fachhochschule BFH, Architektur, Holz und Bau / Technik und Informatik, Pestalozzistrasse 20, 3401 Burgdorf",
+      "website": null,
+      "gruendung": "1900",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "RU",
+      "art": "I",
+      "stadt": "Burgdorf BE",
+      "abroad": false,
+      "ort_label": "Burgdorf BE",
+      "cx": 367.7,
+      "cy": 244.9
+    },
+    {
+      "name": "AV Gundoldinger",
+      "lokal": "Salzturm",
+      "lokal_letter": "o",
+      "official_name": "AV Gundoldinger",
+      "kanton": "Luzern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Hotel-Restaurant Wilden Mann, Bahnhofstrasse 30, 6003 Luzern",
+      "website": "https://gundoldinger.ch/",
+      "gruendung": "1958",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "GU",
+      "art": "A",
+      "stadt": "Luzern",
+      "abroad": false,
+      "ort_label": "Luzern",
+      "cx": 518.0,
+      "cy": 246.5
+    },
+    {
+      "name": "FHV Turania",
+      "lokal": "Salzturm",
+      "lokal_letter": "o",
+      "official_name": "FHV Turania",
+      "kanton": "Zürich",
+      "stufe": [
+        "Fachhochschule"
+      ],
+      "adresse": "Neumarkt 9, 8400 Winterthur",
+      "website": "https://turania.ch/",
+      "gruendung": "1892",
+      "sprache": "d",
+      "mitglieder": "m",
+      "kuerzel": "TR",
+      "art": "I",
+      "stadt": "Winterthur",
+      "abroad": false,
+      "ort_label": "Winterthur",
+      "cx": 611.4,
+      "cy": 101.2
+    },
+    {
+      "name": "GV Desertina",
+      "lokal": "Glacier",
+      "lokal_letter": "p",
+      "official_name": "GV Desertina",
+      "kanton": "Graubünden",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Gymnasium Kloster Disentis, Via Sogn Sigisbert 1, 7180 Disentis",
+      "website": "https://gvdesertina.ch/",
+      "gruendung": "1989",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "DE",
+      "art": "G",
+      "stadt": "Disentis",
+      "abroad": false,
+      "ort_label": "Disentis",
+      "cx": 639.2,
+      "cy": 358.4
+    },
+    {
+      "name": "GV Monte Pacis",
+      "lokal": "Glacier",
+      "lokal_letter": "p",
+      "official_name": "GV Monte Pacis",
+      "kanton": "St. Gallen",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Gymnasium Friedberg Gossau, Friedbergstrasse 16, 9200 Gossau",
+      "website": null,
+      "gruendung": "1998",
+      "sprache": "d",
+      "mitglieder": "w",
+      "kuerzel": "MP",
+      "art": "G",
+      "stadt": "Gossau SG",
+      "abroad": false,
+      "ort_label": "Gossau SG",
+      "cx": 726.0,
+      "cy": 128.5
+    },
+    {
+      "name": "CA Rezia",
+      "lokal": "Glacier",
+      "lokal_letter": "p",
+      "official_name": null,
+      "kanton": "Freiburg",
+      "stufe": [],
+      "adresse": null,
+      "website": null,
+      "gruendung": "1939/1957",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "RE",
+      "art": "A",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "GV Zähringia",
+      "lokal": "Glacier",
+      "lokal_letter": "p",
+      "official_name": "GV Zähringia",
+      "kanton": "Freiburg",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Kollegium Sankt Michael, Rue Saint-Pierre Canisius 10, 1700 Fribourg",
+      "website": "https://www.zähringia.ch/",
+      "gruendung": "1843",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "ZÄ",
+      "art": "G",
+      "stadt": "Fribourg",
+      "abroad": false,
+      "ort_label": "Fribourg",
+      "cx": 252.8,
+      "cy": 366.8
+    },
+    {
+      "name": "AV Berchtoldia",
+      "lokal": "Walliserstuba",
+      "lokal_letter": "q",
+      "official_name": "AV Berchtoldia",
+      "kanton": "Bern",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "Restaurant Beaulieu, Erlachstrasse 3, 3012 Bern",
+      "website": "https://www.berchtoldia.ch/",
+      "gruendung": "1917",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "BE",
+      "art": "A",
+      "stadt": "Bern",
+      "abroad": false,
+      "ort_label": "Bern",
+      "cx": 329.9,
+      "cy": 280.0
+    },
+    {
+      "name": "AV Welfen",
+      "lokal": "Walliserstuba",
+      "lokal_letter": "q",
+      "official_name": "AV Welfen",
+      "kanton": "Zürich",
+      "stufe": [
+        "Universität/Hochschule",
+        "Fachhochschule"
+      ],
+      "adresse": "The Alehouse - Palmhof, Universitätstrasse 23, 8006 Zürich",
+      "website": "https://www.avwelfen.ch/",
+      "gruendung": "1921",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "WE",
+      "art": "A",
+      "stadt": "Zürich",
+      "abroad": false,
+      "ort_label": "Zürich",
+      "cx": 569.9,
+      "cy": 141.9
+    },
+    {
+      "name": "GV Wikinger",
+      "lokal": "Walliserstuba",
+      "lokal_letter": "q",
+      "official_name": "GV Wikinger",
+      "kanton": "Schwyz",
+      "stufe": [
+        "Gymnasium"
+      ],
+      "adresse": "Gymnasium Immensee, Bethlehemweg 12, 6405 Immensee",
+      "website": "http://www.gv-wikinger.ch/",
+      "gruendung": "1967",
+      "sprache": "d",
+      "mitglieder": "m/w",
+      "kuerzel": "WI",
+      "art": "G",
+      "stadt": "Immensee",
+      "abroad": false,
+      "ort_label": "Immensee",
+      "cx": 552.6,
+      "cy": 232.0
+    }
+  ],
+  "ch": {
+    "meta": {
+      "w": 1000.0,
+      "h": 640.0,
+      "minx": 5.955902,
+      "maxx": 10.4920634,
+      "miny": 51.66987566553969,
+      "maxy": 54.57307938864798
+    },
+    "paths": {
+      "Aargau": "M387.5 88.0L404.3 94.7L403.6 103.2L413.6 96.1L413.9 89.9L419.2 90.1L420.6 94.6L423.4 93.5L423.2 96.6L427.2 98.9L429.6 105.9L438.9 105.9L437.4 113.3L445.0 114.1L447.5 125.7L442.5 126.3L452.2 131.4L452.9 135.1L456.5 135.0L456.6 143.4L452.9 147.6L451.8 154.1L439.2 160.5L439.1 155.5L430.5 152.5L426.2 162.4L419.9 164.2L415.8 174.4L412.1 177.3L412.3 183.4L415.0 187.2L430.8 184.3L436.0 186.9L442.2 181.0L439.7 174.3L449.6 172.1L454.3 179.3L454.1 184.2L464.5 183.4L463.1 180.6L470.1 178.1L478.1 185.1L489.2 181.2L489.4 185.4L485.0 186.3L491.5 191.3L495.8 190.1L495.7 184.7L499.1 181.6L501.0 174.7L504.1 175.1L507.7 170.2L516.8 175.4L515.9 179.3L519.3 183.8L521.0 193.5L530.5 216.0L541.9 217.1L542.2 210.0L539.3 205.9L537.7 190.2L541.2 183.4L536.3 169.3L545.2 165.9L551.0 155.0L541.7 157.5L538.0 135.5L530.6 133.0L534.8 132.4L534.8 128.3L537.1 126.5L533.3 123.6L535.9 117.4L531.2 112.0L533.1 107.3L530.7 107.2L529.5 100.1L542.6 86.0L544.5 78.8L538.4 75.7L535.0 79.5L523.2 77.8L516.3 71.8L515.1 65.4L507.3 63.3L500.6 66.6L496.0 61.4L487.0 70.2L474.8 74.0L470.3 82.1L465.5 79.9L455.3 84.5L441.8 82.0L438.3 86.6L431.2 84.4L430.9 77.6L426.8 72.4L411.6 72.2L405.6 82.2L387.5 88.0ZM547.6 130.6L547.3 131.1L547.7 130.8Z",
+      "Appenzell Ausserrhoden": "M713.2 145.7L714.2 148.7L716.8 147.8L714.9 150.5L716.6 153.4L720.1 152.0L722.5 155.6L717.3 159.3L720.5 168.4L716.5 173.8L723.7 177.6L731.4 175.8L741.3 183.0L746.7 182.5L740.2 168.9L741.2 163.0L739.4 159.0L747.4 151.5L746.8 149.1L751.6 147.1L748.3 139.0L754.6 137.9L761.9 143.7L766.1 143.0L767.6 147.7L773.7 151.0L781.9 150.7L781.1 143.5L783.7 132.7L788.6 130.1L786.5 126.6L790.4 123.2L798.1 128.4L796.8 131.5L790.6 130.9L793.8 134.7L800.2 129.3L794.2 123.2L795.5 121.1L810.2 119.8L802.5 114.4L788.5 111.4L788.0 116.1L770.9 123.4L767.0 122.4L764.7 131.3L737.6 135.1L722.3 134.2L718.0 144.9L713.2 145.7ZM751.0 138.1ZM806.2 119.5Z",
+      "Appenzell Innerrhoden": "M739.4 159.0L741.2 163.0L740.2 168.9L746.8 183.0L755.3 187.5L775.3 175.4L780.5 164.1L781.9 150.7L773.7 151.0L767.6 147.7L766.1 143.0L750.1 138.4L748.3 139.0L751.6 147.1L746.8 149.1L747.4 151.5L739.4 159.0ZM750.9 137.8ZM783.1 135.0L790.7 133.5L792.7 135.7L790.6 130.9L796.8 131.5L798.1 128.4L789.9 123.2L786.5 126.6L788.5 130.2L783.1 135.0ZM794.1 122.9L799.6 127.0L799.6 130.4L804.4 129.0L800.8 125.3L807.4 121.6L794.1 122.9ZM806.2 119.3Z",
+      "Basel-Landschaft": "M313.1 129.0L314.5 123.3L302.3 120.5L302.1 123.1L308.9 128.7L313.1 129.0ZM313.1 129.0L321.6 135.4L320.9 139.9L326.6 139.8L327.5 133.5L330.3 132.2L335.4 133.2L335.7 136.8L338.7 138.4L344.5 137.4L347.3 132.4L346.0 129.8L358.2 128.8L355.4 126.3L355.6 121.5L358.3 124.2L365.9 122.9L368.2 113.0L363.4 110.6L364.1 104.4L371.5 106.6L377.0 102.0L377.5 105.4L384.4 107.3L386.7 110.9L381.1 118.0L380.0 127.8L369.7 130.3L369.8 139.1L372.2 144.2L390.6 143.7L395.8 151.7L403.3 153.8L405.1 153.4L407.0 146.2L423.9 138.9L421.8 135.0L424.9 131.6L430.7 134.0L442.2 126.4L438.9 119.5L441.3 114.4L437.4 113.3L438.9 105.9L429.6 105.9L427.2 98.9L423.2 96.6L423.4 93.5L420.6 94.6L418.1 89.4L413.9 89.9L413.6 96.1L403.6 103.2L403.8 94.4L387.5 88.0L379.0 90.0L369.7 80.9L366.3 81.8L367.4 88.0L360.3 94.5L359.6 87.3L352.7 86.5L354.6 82.3L352.4 79.9L340.0 89.1L340.9 91.7L347.2 91.5L345.3 96.3L339.9 94.0L343.1 101.3L348.4 103.9L347.2 113.6L330.8 117.5L328.4 113.4L325.0 114.2L323.0 118.6L326.7 118.5L329.5 122.0L329.0 128.6L321.4 130.0L313.1 129.0Z",
+      "Basel-Stadt": "M352.4 79.9L354.6 82.3L352.7 86.5L359.6 87.3L358.6 90.5L361.3 94.7L367.4 88.0L366.3 81.8L381.4 79.5L382.2 77.6L378.3 72.4L383.1 68.0L379.0 70.9L372.5 69.3L366.7 75.8L360.0 71.6L359.1 76.3L355.1 75.6L352.4 79.9Z",
+      "Bern": "M353.3 158.8L339.5 165.4L313.6 161.2L306.9 164.2L305.7 168.2L317.7 166.8L316.1 168.7L316.5 180.4L311.5 179.6L306.3 183.1L304.4 176.5L308.2 175.0L304.1 169.9L283.7 170.9L275.6 167.6L266.3 168.0L267.4 174.3L261.7 179.3L264.5 183.1L251.4 186.5L247.7 183.1L243.4 184.7L243.1 188.4L235.3 200.0L229.4 200.7L225.9 206.9L219.6 202.7L204.5 214.6L201.9 207.0L199.6 209.7L205.7 220.9L200.8 235.8L214.7 226.9L237.0 222.1L239.0 223.0L235.4 227.0L236.5 229.8L239.1 228.1L249.3 235.6L247.1 238.8L249.5 244.0L237.6 253.5L235.7 261.4L239.0 269.8L250.5 271.0L278.2 261.3L282.1 268.3L273.1 275.3L276.7 277.4L274.7 282.9L277.1 286.4L276.0 292.7L271.6 295.5L280.9 294.4L291.9 299.0L308.1 299.9L309.4 307.5L307.2 310.7L302.0 311.2L303.1 309.3L299.9 307.7L296.8 311.1L303.2 317.6L300.8 319.2L297.3 333.3L294.2 336.9L297.1 341.0L296.4 352.9L307.2 356.1L306.4 360.4L314.0 363.2L311.6 374.3L313.3 374.1L308.9 379.5L306.4 374.4L301.0 374.6L302.9 378.7L299.2 380.4L299.0 385.2L300.9 394.8L297.1 398.6L292.2 397.2L282.4 407.0L285.1 417.4L282.2 428.0L279.6 428.4L281.4 438.9L279.2 442.8L272.6 444.9L276.4 451.0L272.9 462.9L280.9 468.4L278.4 469.8L279.0 478.8L286.1 478.3L288.1 475.8L288.0 469.5L298.6 464.1L298.0 471.5L299.8 474.2L308.4 471.9L318.2 463.7L326.9 460.6L332.1 463.7L335.9 460.9L338.0 465.7L348.8 463.5L352.6 459.7L346.7 456.1L347.9 453.1L358.4 450.6L361.5 452.6L364.6 444.5L368.2 441.8L387.9 451.5L416.4 431.1L428.1 429.8L443.5 420.1L444.7 416.6L442.5 411.6L453.9 404.0L489.1 414.1L490.5 417.7L507.5 414.8L526.4 403.6L531.0 397.8L532.5 381.2L541.1 375.2L538.4 368.3L538.7 362.3L550.3 363.7L550.7 356.5L547.4 343.2L549.1 337.4L542.0 336.1L538.0 339.0L536.9 335.0L532.0 331.7L524.0 334.2L513.1 342.9L503.6 337.7L499.6 340.4L492.5 337.4L483.0 342.4L470.5 331.8L457.5 331.0L445.3 335.2L434.9 322.6L423.5 315.9L421.9 307.1L419.2 304.8L419.0 301.0L424.6 295.7L424.2 292.1L421.3 290.9L423.0 287.1L431.3 284.9L435.4 279.6L440.1 269.4L439.2 265.5L441.0 262.2L429.0 261.3L426.9 253.6L421.2 247.2L424.5 234.6L421.3 224.7L425.5 221.7L426.4 217.8L423.4 212.8L424.3 205.7L414.6 190.8L412.1 177.3L407.0 176.4L403.5 180.4L400.9 176.5L391.7 179.4L381.1 168.0L358.1 173.8L361.1 177.1L361.5 183.8L368.2 190.0L371.4 188.9L372.9 198.0L378.2 200.2L378.5 208.8L375.7 208.8L372.4 215.1L365.9 212.6L359.4 215.6L354.4 208.8L346.1 210.8L344.9 211.9L347.0 215.2L342.5 222.7L331.9 228.3L334.9 235.3L330.4 239.1L326.2 237.4L325.8 230.8L314.4 232.4L312.0 223.7L327.2 223.3L323.2 219.4L328.9 213.1L334.4 213.9L339.7 208.3L336.1 207.7L334.0 204.6L335.0 201.6L329.3 201.9L321.0 210.8L314.9 211.5L316.6 209.5L314.7 205.0L310.7 200.4L308.3 201.3L305.2 192.9L321.8 185.5L322.2 181.1L332.9 177.6L339.2 169.9L347.6 167.9L353.3 158.8ZM277.6 285.7L280.9 282.7L281.9 283.3L281.8 286.1L278.3 287.8L277.6 285.7ZM378.9 213.5L381.3 209.5L384.7 211.0L382.3 213.9L378.9 213.5ZM353.3 158.8L354.0 159.1L355.5 158.2L356.3 156.7L351.9 151.4L346.5 158.7L353.3 158.8ZM255.1 292.2L256.6 295.4L260.7 293.2L259.9 289.4L255.1 292.2Z",
+      "Fribourg": "M173.3 318.9L183.3 328.0L180.8 331.2L191.7 336.6L199.1 331.7L203.6 335.8L210.6 334.4L215.1 326.3L209.2 326.1L209.8 316.8L214.9 310.7L211.0 306.6L206.3 306.9L212.8 304.9L200.6 292.5L173.3 318.9ZM174.8 349.8L178.7 354.0L183.1 344.7L180.1 343.5L174.8 349.8ZM183.4 350.6L187.7 351.4L192.3 348.6L199.7 352.1L204.2 344.0L196.6 335.9L189.7 347.7L183.4 350.6ZM184.9 400.0L189.0 399.1L189.2 396.7L193.8 400.1L196.3 397.3L199.3 398.6L204.7 404.4L208.5 401.9L208.6 404.6L199.7 414.2L198.2 410.9L191.7 410.2L188.5 416.2L196.9 426.3L199.9 426.2L207.4 417.7L207.2 421.7L210.6 420.0L220.1 423.6L226.1 432.1L225.6 436.7L228.4 440.6L227.4 444.1L234.1 441.1L235.0 436.7L243.6 428.3L252.3 428.4L257.2 424.6L262.9 415.1L272.5 409.3L275.9 413.7L292.2 397.2L298.1 398.1L300.9 394.8L299.2 380.4L302.9 378.7L301.0 374.6L306.4 374.4L308.9 379.5L313.3 374.1L311.6 374.3L314.0 363.2L306.4 360.4L307.2 356.1L296.4 352.9L297.1 341.0L294.2 336.9L297.3 333.3L300.8 319.2L303.2 317.6L296.8 311.1L299.9 307.7L303.1 309.3L302.0 311.2L307.2 310.7L309.4 307.5L308.1 299.9L291.9 299.0L280.9 294.4L271.6 295.5L276.0 292.7L277.1 286.4L274.7 282.9L276.7 277.4L273.1 275.3L282.1 268.3L278.2 261.3L250.5 271.0L239.0 269.8L244.1 272.7L242.9 283.2L250.8 293.8L244.3 299.8L245.7 304.7L238.4 313.2L236.6 311.5L238.9 308.3L236.8 306.5L238.0 304.2L233.7 301.8L230.0 303.9L228.8 302.4L232.3 299.2L226.0 292.6L227.2 289.3L222.4 287.8L214.3 278.4L207.3 287.4L222.4 306.8L221.0 301.6L225.9 301.5L227.7 304.2L225.2 311.8L228.5 318.1L226.8 320.8L223.8 320.1L222.5 318.8L220.6 323.1L222.8 327.0L220.7 331.9L210.2 341.1L217.1 346.0L205.8 362.0L199.9 366.2L201.9 368.6L200.9 372.9L193.4 372.2L190.2 376.8L185.8 376.4L186.9 389.3L184.9 400.0ZM255.1 292.2L259.9 289.4L260.7 293.2L256.6 295.4L255.1 292.2ZM223.8 319.0L223.8 319.5L223.8 319.0ZM277.6 285.7L278.3 287.8L281.8 286.1L281.9 283.3L277.6 285.7Z",
+      "Genève": "M0.0 541.5L8.4 537.7L17.5 540.9L21.2 535.5L39.8 538.6L50.6 531.4L51.0 526.3L58.6 519.8L74.7 512.0L78.0 502.1L74.8 502.1L74.7 499.4L71.2 503.7L67.1 503.6L62.1 495.3L65.5 491.2L63.7 486.8L58.1 484.3L53.5 493.1L37.1 482.6L36.1 490.0L32.3 492.9L37.2 503.7L32.1 508.0L29.1 505.0L23.7 505.4L19.9 510.0L17.1 507.7L7.6 513.1L8.1 515.2L4.1 515.2L1.7 521.0L8.6 525.8L0.0 541.5ZM48.4 471.8L47.5 475.2L50.4 473.5L48.4 471.8ZM47.4 469.5L60.9 478.4L62.9 474.2L49.5 467.5L47.4 469.5Z",
+      "Glarus": "M642.7 314.3L645.0 318.5L644.0 323.7L652.3 324.3L652.1 327.7L655.3 329.0L675.5 322.3L681.2 311.7L681.1 306.8L685.3 303.6L692.0 305.0L695.8 311.6L702.1 307.9L705.6 304.0L704.8 302.1L712.6 303.2L724.0 293.0L726.8 286.9L723.2 281.2L726.2 264.9L723.2 255.6L717.0 251.8L707.6 254.6L701.5 250.7L709.6 246.2L713.0 240.7L712.9 223.3L686.2 221.3L672.3 207.0L669.6 210.3L663.9 219.1L664.7 229.5L661.0 232.8L665.8 235.6L662.4 238.7L659.6 247.4L649.7 250.9L649.8 254.5L647.5 255.7L658.2 267.3L656.1 269.1L659.1 273.9L664.8 276.3L661.2 283.1L663.0 287.0L656.8 289.2L660.8 295.4L661.8 302.2L642.7 314.3Z",
+      "Graubünden": "M594.2 381.0L599.8 385.7L600.6 399.1L604.6 398.2L608.8 401.4L616.1 399.8L627.1 403.9L633.5 401.3L636.5 403.9L649.8 397.2L652.8 393.2L650.6 387.1L654.1 384.8L658.2 386.2L660.7 381.7L662.7 391.3L670.0 388.4L678.6 392.1L680.7 397.5L675.3 409.0L675.9 420.3L681.3 430.4L689.9 432.1L692.0 436.9L690.7 445.9L693.8 452.1L690.9 454.5L691.5 469.8L685.7 476.5L687.5 484.0L683.0 490.6L688.2 500.8L686.8 508.6L690.2 515.5L697.3 519.9L704.9 529.5L711.6 529.5L715.6 517.3L719.3 515.4L719.8 510.7L725.8 509.3L726.3 498.8L733.9 489.1L733.1 485.2L737.1 479.4L735.5 476.6L737.2 474.2L736.4 470.4L731.9 466.5L733.8 461.0L731.9 457.8L733.1 452.4L726.1 446.2L725.5 441.2L732.4 436.5L731.5 429.4L733.3 425.3L751.0 421.2L753.4 422.9L752.3 426.1L754.0 429.1L761.3 434.8L766.8 424.9L773.4 421.6L772.7 429.1L770.1 429.2L773.1 430.4L773.7 434.0L771.3 449.6L774.5 459.8L772.7 463.9L780.5 467.6L785.4 479.5L792.2 487.4L811.1 492.6L820.3 487.1L827.5 490.7L831.1 483.8L829.2 480.6L831.5 477.7L830.5 475.1L833.5 471.9L842.3 477.0L854.6 468.7L862.5 468.2L871.0 462.3L875.0 467.1L882.3 462.9L883.7 467.8L890.7 471.8L887.1 480.8L891.5 483.9L890.6 492.9L903.8 499.0L904.9 504.6L901.2 510.6L907.0 514.5L912.4 510.9L920.7 512.1L930.4 501.4L925.5 490.4L917.2 483.6L914.9 474.7L915.4 471.4L920.0 468.7L919.7 463.3L927.2 460.2L928.3 453.8L924.1 451.7L923.1 447.1L909.2 449.5L900.8 442.5L903.5 435.5L901.0 430.6L902.3 424.3L900.8 421.0L903.4 416.9L901.2 411.2L909.7 403.9L908.9 400.1L913.7 397.7L914.1 388.7L919.7 390.5L934.0 383.8L939.0 386.7L944.3 380.8L948.6 388.9L944.8 394.8L945.8 400.2L954.9 401.6L956.8 408.2L963.3 407.6L966.1 410.5L969.1 406.3L979.1 410.1L983.7 407.8L991.3 414.4L995.5 410.5L1000.0 387.2L989.9 378.9L980.2 380.3L975.7 365.1L983.2 357.1L983.8 353.9L979.9 349.2L989.1 342.7L988.6 336.2L984.7 331.6L992.4 322.7L992.2 318.1L995.5 312.2L994.0 300.7L998.7 290.6L999.4 283.4L985.5 277.1L985.6 271.2L976.3 263.3L967.9 266.7L963.8 278.2L959.7 279.4L961.2 287.5L957.0 289.2L944.6 285.5L944.9 289.6L941.3 296.9L943.3 300.6L942.8 306.5L934.2 306.5L928.8 311.5L914.8 314.7L910.8 308.1L902.8 307.3L903.0 303.1L895.5 295.1L889.3 294.8L886.7 290.5L877.7 291.3L864.2 284.5L864.8 277.2L863.0 275.2L867.8 266.4L863.0 260.2L864.2 256.5L855.4 259.3L844.1 250.9L829.4 249.3L821.4 243.2L810.5 246.8L804.1 243.4L794.3 247.7L790.1 242.3L778.2 247.5L777.1 245.2L776.5 248.0L791.3 270.9L785.8 272.6L785.4 277.6L778.3 284.2L776.4 289.0L778.7 291.7L774.1 295.7L774.2 299.7L771.2 300.1L770.8 303.8L755.2 296.4L730.0 294.6L725.9 290.4L715.1 301.9L704.8 302.1L705.6 304.0L702.1 307.9L695.8 311.6L692.0 305.0L685.3 303.6L681.1 306.8L681.2 311.7L673.1 324.3L655.3 329.0L652.1 327.7L652.3 324.3L645.1 323.4L637.6 330.0L633.2 330.4L634.6 338.5L631.1 339.9L629.8 348.0L623.0 350.9L619.5 345.6L615.4 348.5L614.4 355.0L599.7 361.9L600.2 371.5L595.0 376.1L594.2 381.0Z",
+      "Jura": "M195.1 208.0L199.5 209.7L201.9 207.0L204.5 214.6L219.6 202.7L225.9 206.9L229.4 200.7L235.3 200.0L243.1 188.4L243.4 184.7L247.7 183.1L251.4 186.5L264.5 183.1L261.7 179.3L267.4 174.3L266.3 168.0L275.6 167.6L283.7 170.9L304.1 169.9L308.2 175.0L304.4 176.5L306.3 183.1L311.5 179.6L316.5 180.4L316.1 168.7L317.7 166.8L305.7 168.2L306.9 164.2L313.6 161.2L339.5 165.4L353.3 158.8L346.5 158.7L351.9 151.4L349.0 150.6L349.1 146.5L345.2 144.9L345.6 142.6L332.3 143.2L320.9 139.9L321.6 135.4L314.8 129.5L308.9 128.7L302.1 123.1L302.3 120.5L284.5 126.9L281.6 121.0L267.7 119.5L269.3 111.4L274.5 102.8L265.9 104.2L258.4 99.7L246.7 104.8L233.4 99.9L226.4 102.9L230.7 115.9L217.0 122.7L216.6 131.6L211.0 132.1L211.1 137.4L204.5 142.4L203.6 149.0L224.6 146.5L233.6 142.4L241.1 146.0L241.2 150.6L243.9 151.7L240.2 157.5L232.4 158.1L233.7 161.3L231.8 165.8L217.2 170.4L220.4 184.6L195.1 208.0Z",
+      "Luzern": "M414.6 190.6L424.3 205.7L423.4 212.8L426.4 217.8L425.5 221.7L421.3 224.7L424.5 234.6L421.2 247.2L426.9 253.6L429.0 261.3L441.0 262.2L438.7 273.4L431.9 284.4L422.6 287.8L421.3 290.9L424.2 292.1L424.6 295.7L419.0 301.0L419.2 304.8L421.9 307.1L423.5 315.9L434.9 322.6L445.3 335.2L463.0 330.1L464.8 325.3L459.9 316.1L465.5 307.7L466.0 297.0L471.5 291.8L474.6 293.0L475.2 298.0L480.3 288.4L486.9 283.1L483.7 277.1L491.9 272.5L501.1 273.0L498.7 269.4L500.9 265.7L504.4 267.9L509.2 263.9L520.9 263.5L524.4 266.9L531.9 256.9L535.2 257.6L535.6 263.9L544.5 263.9L545.0 257.8L554.0 260.3L555.0 264.8L563.8 259.3L563.8 256.3L547.9 242.9L536.7 243.5L536.4 240.6L544.1 229.7L549.8 226.3L559.3 230.9L559.5 226.5L556.5 222.5L550.7 226.5L549.7 220.9L542.7 223.7L541.5 217.8L530.5 216.0L521.0 193.5L519.3 183.8L515.9 179.3L516.8 175.4L512.1 171.9L506.3 170.5L504.1 175.1L501.0 174.7L499.1 181.6L495.7 184.7L495.8 190.1L491.5 191.3L485.0 186.3L489.4 185.4L489.2 181.2L478.1 185.1L470.1 178.1L463.1 180.6L464.5 183.4L454.1 184.2L454.3 179.3L449.6 172.1L439.7 174.3L442.2 181.0L436.0 186.9L428.0 184.6L415.2 187.0L414.6 190.6Z",
+      "Neuchâtel": "M105.1 286.4L112.1 298.7L111.1 311.3L112.6 312.4L148.0 299.3L152.4 292.2L168.6 284.0L167.7 293.7L172.9 297.3L171.2 305.8L176.2 305.2L181.6 310.8L214.3 278.4L230.7 267.6L239.1 270.0L235.7 261.4L237.6 253.5L249.5 244.0L247.1 238.8L249.3 235.6L239.1 228.1L236.5 229.8L235.4 227.0L239.0 223.0L237.0 222.1L214.7 226.9L200.8 235.8L205.7 220.9L199.0 209.8L187.4 221.0L173.0 227.9L173.2 233.9L164.6 236.8L165.4 239.3L162.2 241.8L168.3 246.8L155.0 254.5L149.4 263.9L121.0 274.4L119.2 271.7L105.1 286.4Z",
+      "Nidwalden": "M498.7 269.4L501.1 272.0L508.1 269.7L518.3 271.1L518.9 278.8L514.2 284.7L518.9 287.8L525.2 286.2L526.3 290.8L523.0 302.7L524.5 318.7L521.6 321.3L537.8 337.0L544.6 335.2L533.0 322.6L530.9 306.2L534.8 304.7L533.2 312.4L541.6 305.4L543.3 311.1L554.4 310.2L553.6 303.3L556.2 301.3L551.7 296.0L557.8 289.7L561.5 291.0L570.6 286.6L570.5 282.9L573.8 282.6L573.0 275.2L577.4 268.8L576.5 266.5L560.1 270.9L553.2 268.4L554.0 260.3L545.0 257.8L544.5 263.9L535.6 263.9L535.2 257.6L531.9 256.9L524.4 266.9L520.9 263.5L509.2 263.9L504.4 267.9L500.9 265.7L498.7 269.4Z",
+      "Obwalden": "M459.9 316.1L464.8 325.3L461.0 332.0L470.5 331.8L483.0 342.4L492.5 337.4L499.6 340.4L503.6 337.7L513.1 342.9L523.8 334.3L532.0 331.5L521.6 321.3L524.5 318.7L523.0 302.7L526.3 290.8L525.2 286.2L518.9 287.8L514.2 284.7L518.9 278.8L519.2 273.4L517.1 270.6L506.7 269.8L484.8 276.1L483.9 278.6L486.7 283.5L480.3 288.4L475.2 298.0L474.6 293.0L471.5 291.8L466.0 297.0L465.5 307.7L459.9 316.1ZM530.3 307.7L532.4 308.7L533.0 322.6L544.6 335.2L537.8 337.0L538.0 339.0L542.0 336.1L549.5 339.6L559.0 336.7L556.7 328.4L554.5 329.3L553.0 327.7L557.2 326.3L556.0 323.4L557.8 317.5L562.4 313.2L560.4 310.6L543.4 311.2L541.6 305.4L533.2 312.4L534.6 304.2L530.3 307.7Z",
+      "Schaffhausen": "M539.8 36.2L543.4 40.8L540.2 43.3L541.5 46.6L548.7 50.7L553.3 49.6L554.2 55.4L556.0 55.3L554.5 54.4L555.7 51.9L559.2 54.5L567.9 53.3L566.8 48.5L570.0 49.7L569.7 47.0L574.0 45.3L578.0 48.2L584.3 45.8L588.7 42.9L588.4 38.3L596.8 40.4L595.8 38.4L599.7 36.2L597.1 31.2L605.2 30.6L608.9 38.6L611.1 37.9L612.9 30.2L607.4 25.7L614.0 18.5L608.0 14.1L602.4 16.4L600.8 7.2L595.6 5.5L595.4 2.6L593.0 5.8L594.6 11.5L589.1 16.2L586.2 8.0L587.0 3.3L577.5 2.9L575.8 0.0L574.5 5.2L577.9 8.8L557.5 12.2L550.0 22.4L550.9 28.2L539.8 36.2ZM568.2 74.1L573.7 83.8L582.0 66.5L579.1 69.5L574.0 68.6L568.2 74.1ZM620.2 33.3L629.2 37.7L626.3 39.3L626.1 43.6L633.8 44.0L639.0 48.4L637.9 51.6L643.6 50.3L643.2 45.3L638.1 41.5L639.7 38.0L638.3 36.3L643.2 37.5L643.0 34.2L631.2 31.4L632.8 29.7L628.0 27.5L629.7 25.6L628.5 23.0L626.2 24.2L626.8 26.7L620.4 29.3L620.2 33.3Z",
+      "Schwyz": "M536.3 240.8L538.6 244.1L547.9 242.9L563.8 256.3L562.8 261.9L553.8 264.5L553.2 268.4L560.1 270.9L582.3 266.5L583.9 278.9L603.4 280.5L606.6 290.1L620.6 282.2L624.3 285.8L629.3 282.2L632.9 284.1L634.9 293.1L637.7 291.5L638.8 300.4L663.1 286.7L661.2 283.1L664.8 276.3L659.1 273.9L656.1 269.1L658.2 267.3L647.5 255.7L649.8 254.5L649.7 250.9L659.6 247.4L662.4 238.7L665.8 235.6L660.9 233.7L664.7 229.5L663.9 219.1L672.1 207.2L667.2 204.1L662.7 205.2L661.7 198.7L663.4 199.2L665.4 194.4L664.3 192.9L636.1 195.9L625.5 191.2L603.7 199.7L600.6 205.4L605.2 214.5L592.0 232.8L575.3 237.1L574.6 233.0L565.7 234.3L549.8 226.3L543.3 230.4L540.2 237.8L536.3 240.8Z",
+      "Solothurn": "M305.2 192.9L308.3 201.3L310.7 200.4L314.7 205.0L316.6 209.5L314.9 211.5L321.0 210.8L329.3 201.9L335.0 201.6L334.0 204.6L336.1 207.7L339.7 208.3L334.4 213.9L328.9 213.1L323.2 219.4L327.2 223.3L311.8 224.2L314.4 232.4L325.8 230.8L326.2 237.4L330.4 239.1L334.9 235.3L331.9 228.3L342.5 222.7L347.0 215.2L344.9 211.9L346.1 210.8L354.4 208.8L359.4 215.6L365.9 212.6L372.4 215.1L375.7 208.8L378.5 208.8L378.2 200.2L372.9 198.0L371.4 188.9L368.2 190.0L361.5 183.8L361.1 177.1L358.1 173.8L381.1 168.0L391.7 179.4L400.9 176.5L403.5 180.4L407.2 176.4L410.2 178.5L415.8 174.4L420.0 164.1L426.2 162.4L430.3 152.5L439.1 155.5L439.2 160.5L451.8 154.1L457.5 138.9L456.5 135.0L452.8 135.0L452.2 131.4L442.5 126.3L447.8 124.2L443.6 113.1L438.9 119.5L442.2 126.4L440.7 128.5L430.7 134.0L424.9 131.6L421.8 135.0L423.9 138.9L407.0 146.2L405.1 153.4L395.8 151.7L390.6 143.7L372.2 144.2L369.8 139.1L369.7 130.3L380.0 127.8L381.1 118.0L386.7 110.9L384.4 107.3L377.5 105.4L377.0 102.0L371.5 106.6L364.1 104.4L363.4 110.6L368.2 113.0L365.9 122.9L358.3 124.2L355.6 121.5L355.4 126.3L358.2 128.8L346.0 129.8L347.3 132.4L345.1 136.4L340.9 138.5L335.8 136.9L335.4 133.2L327.9 132.8L326.3 140.7L345.6 142.6L345.2 144.9L349.1 146.5L349.0 150.6L353.7 152.3L356.0 157.5L351.1 160.8L347.6 167.9L339.2 169.9L332.9 177.6L322.2 181.1L321.8 185.5L305.2 192.9ZM313.1 129.0L328.0 129.2L330.6 124.5L326.7 118.5L323.0 118.6L314.4 122.8L313.1 129.0ZM322.9 107.4L330.6 109.6L328.3 113.2L330.8 117.5L347.2 113.6L346.4 109.5L348.5 105.8L347.4 101.8L342.8 100.1L337.6 106.8L334.0 107.2L326.1 101.6L322.9 107.4ZM378.9 213.5L382.3 213.9L384.7 211.0L381.3 209.5L378.9 213.5Z",
+      "St. Gallen": "M626.0 185.7L629.4 192.7L634.5 195.7L664.6 193.1L663.4 199.2L661.7 198.7L662.7 205.2L670.1 205.4L686.1 221.3L712.9 223.3L713.0 240.7L709.6 246.2L701.5 250.7L707.6 254.6L717.0 251.8L723.2 255.6L726.1 264.0L725.3 276.7L723.2 280.9L726.2 284.5L725.9 290.4L730.0 294.6L739.4 293.8L762.2 298.4L770.0 304.4L778.7 291.7L776.6 290.6L777.0 287.2L782.3 278.3L785.4 277.6L785.5 272.9L791.3 270.9L775.1 243.4L784.3 235.6L785.6 231.5L783.2 218.1L779.2 210.1L779.0 199.7L788.1 175.5L800.7 160.4L803.5 150.8L808.7 144.6L817.1 143.0L819.7 136.8L814.7 132.0L813.1 122.6L816.3 116.5L808.3 114.8L805.4 110.6L802.3 112.9L795.0 102.2L794.2 87.3L782.8 84.7L760.7 102.9L758.6 109.1L755.0 105.1L751.9 105.7L753.5 100.8L745.3 100.5L749.6 94.6L746.9 94.4L745.9 90.7L730.3 97.1L740.9 97.8L739.0 101.5L741.0 100.8L741.8 103.9L736.9 108.4L718.1 107.8L717.3 104.4L709.4 102.7L708.4 99.6L705.3 105.0L697.2 107.6L690.9 106.6L689.2 102.5L683.4 105.1L680.0 102.3L671.9 107.2L677.6 111.8L677.1 114.7L684.9 118.5L668.3 123.9L669.8 126.3L668.6 129.9L665.9 130.1L663.6 138.3L658.9 140.7L662.3 148.6L664.9 149.0L667.8 159.8L656.5 169.9L659.8 172.3L657.2 178.7L640.4 184.5L638.4 182.0L631.7 182.1L626.0 185.7ZM713.2 145.7L718.0 144.9L722.3 134.2L737.6 135.1L764.7 131.3L767.0 122.4L770.9 123.4L788.0 116.1L788.5 111.4L802.5 114.4L810.2 119.8L800.8 125.3L804.4 129.0L792.7 135.7L790.7 133.5L783.3 135.3L781.1 143.5L781.8 156.4L778.0 171.4L769.7 180.4L759.7 186.4L755.3 187.5L746.7 182.5L741.3 183.0L731.4 175.8L723.7 177.6L716.5 173.8L720.5 168.4L717.3 159.3L722.5 155.6L720.1 152.0L716.6 153.4L714.9 150.5L716.8 147.8L714.2 148.7L713.2 145.7ZM769.9 101.6L771.9 98.6L777.7 103.0L773.4 106.1L769.9 101.6ZM749.8 97.1L749.2 97.9L750.1 98.2L749.8 97.1Z",
+      "Thurgau": "M597.9 43.0L602.3 51.9L606.8 54.6L615.3 55.6L623.1 51.2L624.5 46.9L628.1 47.1L628.1 51.2L632.8 53.0L627.6 67.9L615.5 60.8L613.6 65.7L615.6 70.8L628.3 73.8L628.6 77.6L633.9 77.0L638.2 80.2L633.1 82.7L636.0 90.3L648.7 93.1L648.5 105.8L644.8 109.2L651.0 117.8L650.5 120.9L656.2 122.0L650.7 123.3L652.1 127.6L649.8 132.9L658.2 137.7L658.6 141.4L663.7 138.2L665.9 130.1L668.6 129.9L669.8 126.3L668.3 123.9L684.9 118.5L672.9 110.0L671.9 107.1L673.8 104.2L689.2 102.5L690.9 106.6L697.2 107.6L705.3 105.0L708.4 99.6L709.4 102.7L717.3 104.4L718.1 107.8L736.9 108.4L741.8 103.9L741.0 100.8L739.0 101.5L740.9 97.8L737.9 95.8L735.4 98.8L730.3 97.1L745.9 90.7L746.9 94.4L749.6 94.6L745.3 100.5L753.5 100.8L751.9 105.7L755.0 105.1L758.6 109.1L760.7 102.9L782.8 84.7L758.1 61.6L727.6 49.1L709.9 50.6L704.3 46.2L676.3 39.9L648.0 52.5L641.4 49.9L637.9 51.6L639.0 48.4L633.7 43.9L624.6 43.6L616.3 38.6L602.7 37.1L597.9 43.0ZM749.2 97.9L749.8 97.1L750.1 98.2L749.2 97.9ZM769.9 101.6L773.4 106.1L777.7 103.0L771.9 98.6L769.9 101.6Z",
+      "Ticino": "M534.9 437.1L537.3 439.7L549.0 435.8L553.3 442.0L551.3 448.8L554.5 457.5L552.2 460.5L554.3 468.2L552.4 471.1L553.2 477.3L544.9 488.7L551.1 499.7L548.6 504.4L552.9 505.8L554.3 509.7L568.0 514.2L569.8 520.7L574.9 525.1L577.1 531.4L583.6 534.2L581.3 538.2L585.5 545.0L593.4 544.4L595.6 547.8L608.0 552.7L614.3 544.7L618.2 551.3L623.2 553.7L628.3 551.4L638.5 559.6L639.0 564.0L636.7 568.2L633.3 568.8L634.8 569.7L625.5 581.0L623.9 587.1L633.9 587.4L642.0 596.1L647.6 596.6L647.6 605.4L652.2 609.7L656.5 624.7L659.0 625.8L652.2 633.6L651.7 637.3L661.4 633.2L664.5 636.7L670.5 635.9L669.7 640.0L678.6 639.8L683.2 623.7L690.7 615.1L688.0 615.5L688.0 611.7L684.3 608.7L675.3 606.3L674.2 596.1L668.6 593.0L677.3 585.6L673.2 571.8L676.1 566.9L688.1 563.2L690.8 556.0L687.1 546.1L697.9 540.8L706.3 529.8L690.2 515.5L686.8 508.6L688.2 500.8L683.0 490.6L687.5 484.0L685.7 476.5L691.5 469.8L690.9 454.5L693.8 452.1L690.7 445.9L692.0 436.9L689.9 432.1L681.3 430.4L675.9 420.3L675.3 409.0L680.7 397.5L678.6 392.1L670.0 388.4L662.7 391.3L660.7 381.7L658.2 386.2L654.1 384.8L650.6 387.1L652.8 393.2L651.5 395.8L636.5 403.9L633.5 401.3L627.1 403.9L616.1 399.8L608.3 401.4L604.3 398.2L590.5 403.6L588.5 399.5L580.8 400.7L569.5 396.4L565.5 399.4L563.8 405.2L565.1 411.7L557.0 413.8L548.3 425.7L537.1 425.9L535.7 432.0L537.1 434.5L534.9 437.1ZM661.9 594.8L663.8 588.6L666.1 589.0L665.7 595.8L661.9 594.8Z",
+      "Uri": "M538.7 362.3L541.1 375.2L543.7 376.8L543.3 386.9L540.2 396.7L546.6 411.3L555.9 415.4L565.1 411.7L563.8 405.2L565.5 399.4L569.5 396.4L580.8 400.7L588.5 399.5L590.5 403.6L595.3 402.3L601.0 395.8L599.8 385.7L594.2 381.0L595.0 376.1L600.2 371.5L599.3 362.6L614.4 355.0L615.4 348.5L619.3 345.7L623.0 350.9L629.8 348.0L631.1 339.9L634.6 338.5L633.1 330.6L643.3 325.0L645.0 318.5L642.7 314.3L661.4 303.6L660.8 295.4L656.8 289.2L638.7 300.3L637.7 291.5L634.9 293.1L632.9 284.1L629.3 282.2L624.3 285.8L620.6 282.2L606.6 290.1L603.4 280.5L583.9 278.9L583.6 267.6L576.5 266.5L577.3 269.0L572.9 275.4L573.8 282.6L570.5 282.9L570.6 286.6L561.5 291.0L557.8 289.7L551.7 296.0L556.2 301.3L553.6 303.3L554.4 310.2L562.4 313.2L557.8 317.5L556.9 326.8L553.0 327.7L556.7 328.4L559.0 336.7L552.1 337.8L547.4 343.0L550.7 356.5L550.3 363.7L538.7 362.3Z",
+      "Valais": "M179.6 470.4L186.2 481.7L190.4 483.2L192.7 488.1L200.4 494.2L198.3 502.4L190.8 509.7L186.9 518.5L188.9 525.9L184.3 531.8L185.6 540.3L208.1 544.2L204.2 553.4L206.3 560.2L201.9 567.4L206.2 570.0L213.5 562.9L216.4 563.2L215.9 565.8L226.1 577.4L226.9 582.1L232.5 584.4L235.4 590.2L232.0 593.4L238.4 597.9L239.8 608.0L251.2 623.0L252.5 628.2L256.3 628.2L264.0 621.9L268.8 627.1L273.5 627.9L277.9 618.9L286.8 619.1L295.1 608.4L301.6 612.1L306.1 610.5L315.3 616.2L328.1 605.3L334.8 604.0L334.1 600.4L340.2 595.5L349.8 597.3L351.4 587.9L357.7 588.0L359.9 593.0L376.6 591.3L380.3 597.2L386.7 600.1L386.1 604.3L389.0 607.8L392.2 607.7L395.0 602.3L406.4 609.9L411.3 606.8L420.7 610.0L423.5 606.7L421.6 603.7L424.6 595.0L423.6 591.9L430.5 584.6L448.2 584.9L450.9 579.7L453.4 579.8L453.2 573.7L458.4 569.6L455.4 561.6L458.3 551.6L474.5 548.1L476.1 542.2L484.9 536.7L483.7 532.0L487.1 525.7L481.2 511.7L476.0 508.5L474.9 504.2L468.8 502.0L469.6 498.8L480.9 487.6L490.1 489.0L497.4 485.2L500.0 477.1L508.6 473.5L508.8 467.7L519.6 463.5L520.2 456.5L514.3 453.6L517.6 448.7L522.4 448.0L531.5 439.6L535.1 439.8L537.1 425.9L548.3 425.7L556.1 415.6L544.6 409.0L540.2 396.7L543.3 386.9L543.7 376.8L538.6 374.8L532.5 381.2L531.0 397.8L527.9 402.3L507.5 414.8L490.5 417.7L489.1 414.1L454.2 403.9L442.5 411.6L444.7 416.6L443.5 420.1L428.1 429.8L416.4 431.1L387.9 451.5L368.2 441.8L364.6 444.5L361.5 452.6L358.4 450.6L347.9 453.1L346.7 456.1L352.6 459.7L346.3 464.3L338.0 465.7L335.9 460.9L332.1 463.7L326.9 460.6L318.2 463.7L308.4 471.9L299.8 474.2L298.0 471.5L298.6 464.1L288.0 469.5L286.3 478.1L279.0 478.8L271.9 486.9L273.6 491.6L271.2 493.6L271.7 497.5L261.2 507.9L257.5 508.6L254.7 515.6L237.5 524.1L232.8 518.2L227.4 503.3L216.3 488.9L214.8 478.6L206.9 474.9L204.1 470.7L204.8 463.8L190.9 447.6L186.8 458.6L187.3 463.1L179.6 470.4Z",
+      "Vaud": "M23.8 451.0L45.1 463.0L47.2 467.0L37.5 483.0L53.5 493.1L60.9 478.4L47.8 470.6L48.2 468.2L62.9 474.2L65.5 468.8L83.6 455.0L103.6 451.1L124.2 438.2L160.0 438.8L190.7 447.5L204.8 463.8L204.1 470.7L206.9 474.9L214.8 478.6L216.3 488.9L227.4 503.3L232.8 518.2L237.5 524.1L253.6 516.5L257.5 508.6L261.2 507.9L271.7 497.5L271.2 493.6L273.6 491.6L271.9 486.9L279.0 478.8L278.4 469.8L280.9 468.4L272.9 462.9L276.4 451.0L272.6 444.9L279.2 442.8L281.4 438.9L279.6 428.4L282.2 428.0L285.1 417.4L282.3 406.9L275.9 413.7L272.5 409.3L262.1 415.6L260.0 421.8L252.9 428.1L243.6 428.3L235.0 436.7L234.1 441.1L227.4 444.1L228.4 440.6L225.6 436.7L226.1 432.1L220.1 423.6L210.6 420.0L207.2 421.7L207.4 417.7L199.9 426.2L194.4 424.4L188.5 416.2L190.1 412.5L191.7 410.2L198.2 410.9L199.5 414.4L208.6 404.6L208.5 401.9L204.7 404.4L199.3 398.6L196.3 397.3L193.8 400.1L189.2 396.7L189.0 399.1L185.0 400.1L186.9 389.3L185.8 376.5L190.2 376.8L193.4 372.2L200.6 373.2L201.9 368.6L199.9 366.2L216.1 349.1L216.5 344.1L210.0 341.6L220.7 331.9L222.8 327.0L220.6 323.1L222.5 318.8L223.8 320.1L226.5 320.8L227.9 319.4L225.1 308.4L227.7 304.2L224.4 299.7L221.7 300.8L222.4 306.8L207.3 287.4L200.6 292.5L212.8 304.9L206.3 306.9L211.0 306.6L214.9 310.7L209.8 316.8L209.2 326.1L215.1 326.4L210.6 334.4L203.6 335.8L199.1 331.7L191.7 336.6L180.8 331.2L183.3 328.0L173.3 318.9L181.6 310.8L176.2 305.2L171.2 305.8L172.9 297.3L167.7 293.7L168.6 284.0L152.4 292.2L148.0 299.3L139.3 300.7L116.0 312.8L111.1 311.3L104.7 323.9L110.8 331.5L106.3 340.2L96.8 344.4L94.6 349.9L87.4 355.3L71.9 363.0L49.2 387.1L37.6 395.4L34.1 399.7L44.3 409.7L25.8 435.3L28.8 442.2L23.8 451.0ZM47.5 475.2L48.4 471.8L50.4 473.5L47.5 475.2ZM174.8 349.8L180.1 343.5L183.1 344.7L178.7 354.0L174.8 349.8ZM183.4 350.6L189.7 347.7L196.6 335.9L204.2 344.0L199.7 352.1L192.3 348.6L183.4 350.6ZM223.8 319.5L223.8 319.0L223.8 319.5ZM214.3 278.4L222.4 287.8L227.2 289.3L226.0 292.6L232.3 299.2L228.8 302.4L230.0 303.9L233.7 301.8L238.0 304.2L236.8 306.5L238.9 308.3L236.6 311.5L238.3 313.2L245.7 304.7L244.3 299.8L250.8 293.8L242.9 283.2L244.1 272.7L241.7 270.7L230.7 267.6L214.3 278.4Z",
+      "Zug": "M537.7 190.2L539.3 205.9L542.2 210.0L542.2 223.1L549.7 220.9L551.1 226.6L556.5 222.5L559.5 226.5L559.3 230.9L565.7 234.3L574.6 233.0L576.0 237.1L592.0 232.8L605.2 214.5L603.9 210.5L597.5 211.7L596.3 208.2L588.3 207.4L585.7 198.0L582.6 198.1L579.1 192.7L569.5 191.1L555.0 195.8L547.9 190.4L543.6 191.0L542.4 185.2L541.5 183.3L541.0 182.9L537.7 190.2Z",
+      "Zürich": "M529.5 100.1L530.7 107.2L533.1 107.3L531.2 112.0L535.9 117.4L533.3 123.6L537.1 126.5L534.8 128.3L534.8 132.4L530.6 133.0L538.0 135.5L541.7 157.5L551.0 155.0L545.2 165.9L536.3 169.3L543.6 191.0L547.9 190.4L555.0 195.8L569.5 191.1L579.1 192.8L582.6 198.1L585.7 198.0L588.3 207.4L596.3 208.2L596.4 211.3L599.4 211.7L603.2 210.4L600.8 203.7L605.8 197.8L628.9 192.0L626.0 185.9L627.5 183.4L638.4 182.0L640.4 184.5L656.3 179.4L659.8 172.3L656.5 169.9L667.8 159.8L664.9 149.0L662.2 148.5L658.6 138.1L649.8 132.9L652.1 127.6L650.7 123.3L656.3 122.4L650.5 120.9L651.0 117.8L644.8 109.2L648.5 105.8L648.7 93.1L636.0 90.3L633.1 82.7L638.2 80.2L633.9 77.0L628.6 77.6L628.3 73.8L615.6 70.8L613.6 65.7L615.5 60.8L627.6 67.9L633.1 54.9L628.1 51.2L627.9 47.0L624.5 46.9L623.1 51.2L615.3 55.6L606.9 54.6L601.5 50.8L598.2 40.5L588.4 38.3L588.7 42.9L584.2 45.7L589.2 52.2L586.3 56.0L583.6 55.6L586.0 53.7L584.6 51.1L582.0 54.2L583.9 64.1L578.1 71.7L578.5 75.8L573.8 83.6L568.2 74.1L577.3 64.3L564.5 57.1L562.7 62.6L556.3 63.3L551.3 67.5L553.5 73.4L558.4 72.3L559.7 74.5L542.9 79.7L542.6 86.0L529.5 100.1ZM547.3 131.1L547.6 130.6L547.3 131.1Z"
+    }
+  },
+  "citypts": {
+    "Altdorf UR": [
+      592.0,
+      301.4
+    ],
+    "Appenzell": [
+      761.4,
+      156.3
+    ],
+    "Baldegg LU": [
+      512.4,
+      203.2
+    ],
+    "Basel": [
+      359.8,
+      82.0
+    ],
+    "Bern": [
+      329.9,
+      280.0
+    ],
+    "Beromünster": [
+      493.0,
+      196.1
+    ],
+    "Brig-Glis": [
+      445.2,
+      491.7
+    ],
+    "Bulle FR": [
+      243.0,
+      386.0
+    ],
+    "Burgdorf BE": [
+      367.7,
+      244.9
+    ],
+    "Chur": [
+      787.1,
+      310.2
+    ],
+    "Disentis": [
+      639.2,
+      358.4
+    ],
+    "Einsiedeln": [
+      616.0,
+      221.7
+    ],
+    "Engelberg": [
+      539.8,
+      320.7
+    ],
+    "Freiburg im Breisgau": [
+      417.4,
+      -61.7
+    ],
+    "Fribourg": [
+      252.8,
+      366.8
+    ],
+    "Genève": [
+      42.0,
+      519.5
+    ],
+    "Gossau SG": [
+      726.0,
+      128.5
+    ],
+    "Heerbrugg": [
+      809.3,
+      130.1
+    ],
+    "Immensee": [
+      552.6,
+      232.0
+    ],
+    "Innsbruck": [
+      1198.6,
+      177.3
+    ],
+    "Lausanne": [
+      149.2,
+      417.2
+    ],
+    "Leuven": [
+      -276.6,
+      -1039.5
+    ],
+    "Lugano": [
+      660.3,
+      582.4
+    ],
+    "Luzern": [
+      518.0,
+      246.5
+    ],
+    "Muttenz BL": [
+      371.7,
+      89.6
+    ],
+    "München": [
+      1238.8,
+      -108.2
+    ],
+    "Porrentruy": [
+      247.0,
+      128.0
+    ],
+    "Roma": [
+      1438.9,
+      1841.8
+    ],
+    "Sarnen": [
+      504.9,
+      297.0
+    ],
+    "Schaffhausen": [
+      590.5,
+      36.9
+    ],
+    "Schwyz": [
+      609.8,
+      244.8
+    ],
+    "Sierre": [
+      347.5,
+      490.6
+    ],
+    "Solothurn": [
+      377.8,
+      160.0
+    ],
+    "St-Maurice": [
+      231.2,
+      513.7
+    ],
+    "St. Gallen": [
+      754.0,
+      125.2
+    ],
+    "Stans": [
+      531.3,
+      277.2
+    ],
+    "Sursee": [
+      474.2,
+      207.5
+    ],
+    "Tübingen": [
+      682.9,
+      -235.3
+    ],
+    "Wangen SZ": [
+      648.0,
+      201.1
+    ],
+    "Wil SG": [
+      680.2,
+      112.3
+    ],
+    "Windisch AG": [
+      498.7,
+      107.7
+    ],
+    "Winterthur": [
+      611.4,
+      101.2
+    ],
+    "Zürich": [
+      569.9,
+      141.9
+    ]
+  },
+  "citycoords": {
+    "Altdorf UR": [
+      46.8820732,
+      8.6413922
+    ],
+    "Appenzell": [
+      47.3299506,
+      9.4099311
+    ],
+    "Baldegg LU": [
+      47.1856852,
+      8.2801699
+    ],
+    "Basel": [
+      47.5581077,
+      7.5878261
+    ],
+    "Bern": [
+      46.9484742,
+      7.4521749
+    ],
+    "Beromünster": [
+      47.2076373,
+      8.1924386
+    ],
+    "Brig-Glis": [
+      46.2888361,
+      7.9751936
+    ],
+    "Bulle FR": [
+      46.6190969,
+      7.0581152
+    ],
+    "Burgdorf BE": [
+      47.0571316,
+      7.6237466
+    ],
+    "Chur": [
+      46.854747,
+      9.5264904
+    ],
+    "Disentis": [
+      46.7051061,
+      8.8552112
+    ],
+    "Einsiedeln": [
+      47.1286095,
+      8.7500299
+    ],
+    "Engelberg": [
+      46.8223497,
+      8.4043996
+    ],
+    "Freiburg im Breisgau": [
+      47.9960901,
+      7.8494005
+    ],
+    "Fribourg": [
+      46.6789116,
+      7.1027113
+    ],
+    "Genève": [
+      46.2017559,
+      6.1466014
+    ],
+    "Gossau SG": [
+      47.4155906,
+      9.249359
+    ],
+    "Heerbrugg": [
+      47.4104335,
+      9.6272211
+    ],
+    "Immensee": [
+      47.0968171,
+      8.4626759
+    ],
+    "Innsbruck": [
+      47.2654296,
+      11.3927685
+    ],
+    "Lausanne": [
+      46.5218269,
+      6.6327025
+    ],
+    "Leuven": [
+      50.879202,
+      4.7011675
+    ],
+    "Lugano": [
+      46.0038007,
+      8.9512275
+    ],
+    "Luzern": [
+      47.052144,
+      8.3058123
+    ],
+    "Muttenz BL": [
+      47.5348573,
+      7.6419454
+    ],
+    "München": [
+      48.1371079,
+      11.5753822
+    ],
+    "Porrentruy": [
+      47.4171297,
+      7.0761342
+    ],
+    "Roma": [
+      41.8933203,
+      12.4829321
+    ],
+    "Sarnen": [
+      46.8956729,
+      8.2461492
+    ],
+    "Schaffhausen": [
+      47.6960491,
+      8.634513
+    ],
+    "Schwyz": [
+      47.0571976,
+      8.7222073
+    ],
+    "Sierre": [
+      46.2922522,
+      7.5323195
+    ],
+    "Solothurn": [
+      47.31874,
+      7.6698284
+    ],
+    "St-Maurice": [
+      46.2197694,
+      7.0045193
+    ],
+    "St. Gallen": [
+      47.425618,
+      9.3762397
+    ],
+    "Stans": [
+      46.9570611,
+      8.3661026
+    ],
+    "Sursee": [
+      47.1725301,
+      8.1067781
+    ],
+    "Tübingen": [
+      48.5203263,
+      9.053596
+    ],
+    "Wangen SZ": [
+      47.1923115,
+      8.8953915
+    ],
+    "Wil SG": [
+      47.465266,
+      9.0415478
+    ],
+    "Windisch AG": [
+      47.4793472,
+      8.2179918
+    ],
+    "Winterthur": [
+      47.4991723,
+      8.7291498
+    ],
+    "Zürich": [
+      47.3744489,
+      8.5410422
+    ]
+  }
+}
